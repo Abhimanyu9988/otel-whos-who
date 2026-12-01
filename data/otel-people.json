@@ -22778,20 +22778,7 @@
     {
      "path": "*",
      "teams": [
-      "weaver-package-approvers"
-     ],
-     "users": []
-    },
-    {
-     "path": "/policies/check/backwards-compatibility/",
-     "teams": [
-      "specs-semconv-approvers"
-     ],
-     "users": []
-    },
-    {
-     "path": "/policies/check/stability/",
-     "teams": [
+      "weaver-package-approvers",
       "specs-semconv-approvers"
      ],
      "users": []
@@ -22806,12 +22793,32 @@
     "emeritus": [],
     "maintainer": [
      {
+      "company": "Dash0",
+      "name": "Alexander Wert",
+      "user": "AlexanderWert"
+     },
+     {
+      "company": "Dynatrace",
+      "name": "Armin Ruech",
+      "user": "arminru"
+     },
+     {
+      "company": "Independent",
+      "name": "Christophe Kamphaus",
+      "user": "kamphaus"
+     },
+     {
       "company": "Evertz",
       "name": "Jeremy Blythe",
       "user": "jerbly"
      },
      {
-      "company": "Google LLC",
+      "company": "Dynatrace",
+      "name": "Joao Grassi",
+      "user": "joaopgrassi"
+     },
+     {
+      "company": "Google",
       "name": "Josh Suereth",
       "user": "jsuereth"
      },
@@ -22821,9 +22828,14 @@
       "user": "lquerel"
      },
      {
-      "company": "Grafana Labs",
+      "company": "Google",
       "name": "Liudmila Molkova",
       "user": "lmolkova"
+     },
+     {
+      "company": "Microsoft",
+      "name": "Trask Stalnaker",
+      "user": "trask"
      }
     ],
     "triager": []

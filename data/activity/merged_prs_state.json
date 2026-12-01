@@ -2,12 +2,12 @@
  "open-telemetry/build-tools": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-24T06:15:05Z"
+  "newest": "2026-12-01T04:56:34Z"
  },
  "open-telemetry/community": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-28T03:40:00Z"
+  "newest": "2026-11-30T19:59:36Z"
  },
  "open-telemetry/cpp-build-tools": {
   "cursor": null,
@@ -27,17 +27,17 @@
  "open-telemetry/opamp-go": {
   "cursor": null,
   "done": true,
-  "newest": "2026-10-09T22:44:27Z"
+  "newest": "2026-12-01T02:41:31Z"
  },
  "open-telemetry/opamp-spec": {
   "cursor": null,
   "done": true,
-  "newest": "2026-09-29T15:59:21Z"
+  "newest": "2026-11-30T21:05:40Z"
  },
  "open-telemetry/opentelemetry-android": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-27T14:15:52Z"
+  "newest": "2026-11-30T23:58:00Z"
  },
  "open-telemetry/opentelemetry-announcements": {
   "cursor": null,
@@ -52,37 +52,37 @@
  "open-telemetry/opentelemetry-browser": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-29T05:01:13Z"
+  "newest": "2026-11-30T17:42:48Z"
  },
  "open-telemetry/opentelemetry-collector": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-27T09:59:39Z"
+  "newest": "2026-12-01T05:17:03Z"
  },
  "open-telemetry/opentelemetry-collector-contrib": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-27T22:04:15Z"
+  "newest": "2026-12-01T05:26:15Z"
  },
  "open-telemetry/opentelemetry-collector-releases": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-26T09:20:37Z"
+  "newest": "2026-11-30T20:33:42Z"
  },
  "open-telemetry/opentelemetry-configuration": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-27T10:45:34Z"
+  "newest": "2026-11-30T22:51:08Z"
  },
  "open-telemetry/opentelemetry-cpp": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-28T23:46:28Z"
+  "newest": "2026-11-30T08:42:07Z"
  },
  "open-telemetry/opentelemetry-cpp-contrib": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-28T18:31:55Z"
+  "newest": "2026-11-30T14:12:35Z"
  },
  "open-telemetry/opentelemetry-dart": {
   "cursor": null,
@@ -92,72 +92,72 @@
  "open-telemetry/opentelemetry-demo": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-28T12:12:27Z"
+  "newest": "2026-11-30T18:07:51Z"
  },
  "open-telemetry/opentelemetry-dotnet": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-27T10:11:36Z"
+  "newest": "2026-11-30T13:42:38Z"
  },
  "open-telemetry/opentelemetry-dotnet-contrib": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-27T13:02:13Z"
+  "newest": "2026-11-30T06:34:27Z"
  },
  "open-telemetry/opentelemetry-dotnet-instrumentation": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-27T13:09:09Z"
+  "newest": "2026-11-30T09:38:14Z"
  },
  "open-telemetry/opentelemetry-ebpf-instrumentation": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-27T16:30:34Z"
+  "newest": "2026-11-30T22:14:42Z"
  },
  "open-telemetry/opentelemetry-ebpf-profiler": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-27T11:08:00Z"
+  "newest": "2026-11-30T09:03:47Z"
  },
  "open-telemetry/opentelemetry-ecosystem-explorer": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-27T12:28:26Z"
+  "newest": "2026-11-30T16:50:11Z"
  },
  "open-telemetry/opentelemetry-erlang": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-28T12:58:39Z"
+  "newest": "2026-11-30T10:08:33Z"
  },
  "open-telemetry/opentelemetry-erlang-contrib": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-25T03:40:32Z"
+  "newest": "2026-11-30T05:35:10Z"
  },
  "open-telemetry/opentelemetry-go": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-28T13:37:38Z"
+  "newest": "2026-11-30T22:33:11Z"
  },
  "open-telemetry/opentelemetry-go-build-tools": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-27T17:11:27Z"
+  "newest": "2026-11-30T21:13:31Z"
  },
  "open-telemetry/opentelemetry-go-compile-contrib": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-29T17:50:33Z"
+  "newest": "2026-11-30T18:48:30Z"
  },
  "open-telemetry/opentelemetry-go-compile-instrumentation": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-27T18:58:46Z"
+  "newest": "2026-11-30T18:48:38Z"
  },
  "open-telemetry/opentelemetry-go-contrib": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-27T13:03:48Z"
+  "newest": "2026-11-30T22:44:38Z"
  },
  "open-telemetry/opentelemetry-go-instrumentation": {
   "cursor": null,
@@ -167,22 +167,22 @@
  "open-telemetry/opentelemetry-go-vanityurls": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-23T08:17:32Z"
+  "newest": "2026-11-30T08:22:49Z"
  },
  "open-telemetry/opentelemetry-helm-charts": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-29T04:22:50Z"
+  "newest": "2026-11-30T23:23:37Z"
  },
  "open-telemetry/opentelemetry-injector": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-26T10:41:54Z"
+  "newest": "2026-11-30T19:35:41Z"
  },
  "open-telemetry/opentelemetry-java": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-25T22:46:28Z"
+  "newest": "2026-11-30T18:04:26Z"
  },
  "open-telemetry/opentelemetry-java-contrib": {
   "cursor": null,
@@ -197,22 +197,22 @@
  "open-telemetry/opentelemetry-java-instrumentation": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-29T20:55:42Z"
+  "newest": "2026-12-01T05:14:35Z"
  },
  "open-telemetry/opentelemetry-js": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-28T00:42:02Z"
+  "newest": "2026-11-30T22:03:12Z"
  },
  "open-telemetry/opentelemetry-js-contrib": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-28T02:56:50Z"
+  "newest": "2026-11-30T16:32:12Z"
  },
  "open-telemetry/opentelemetry-kotlin": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-27T18:14:51Z"
+  "newest": "2026-11-30T16:45:31Z"
  },
  "open-telemetry/opentelemetry-lambda": {
   "cursor": null,
@@ -222,7 +222,7 @@
  "open-telemetry/opentelemetry-operator": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-28T19:33:47Z"
+  "newest": "2026-11-30T20:05:34Z"
  },
  "open-telemetry/opentelemetry-packaging": {
   "cursor": null,
@@ -232,7 +232,7 @@
  "open-telemetry/opentelemetry-php": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-30T02:54:56Z"
+  "newest": "2026-11-30T16:54:03Z"
  },
  "open-telemetry/opentelemetry-php-contrib": {
   "cursor": null,
@@ -257,7 +257,7 @@
  "open-telemetry/opentelemetry-proto-go": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-25T08:09:56Z"
+  "newest": "2026-11-30T08:04:18Z"
  },
  "open-telemetry/opentelemetry-proto-java": {
   "cursor": null,
@@ -272,17 +272,17 @@
  "open-telemetry/opentelemetry-python-contrib": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-26T14:06:45Z"
+  "newest": "2026-11-30T16:29:25Z"
  },
  "open-telemetry/opentelemetry-python-genai": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-29T17:53:13Z"
+  "newest": "2026-12-01T05:00:42Z"
  },
  "open-telemetry/opentelemetry-ruby": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-19T23:33:31Z"
+  "newest": "2026-12-01T00:24:22Z"
  },
  "open-telemetry/opentelemetry-ruby-contrib": {
   "cursor": null,
@@ -292,27 +292,27 @@
  "open-telemetry/opentelemetry-ruby-instrumentation": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-24T18:16:43Z"
+  "newest": "2026-11-30T15:11:58Z"
  },
  "open-telemetry/opentelemetry-rust": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-18T04:16:49Z"
+  "newest": "2026-12-01T00:57:08Z"
  },
  "open-telemetry/opentelemetry-rust-contrib": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-24T18:21:58Z"
+  "newest": "2026-12-01T03:20:18Z"
  },
  "open-telemetry/opentelemetry-specification": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-29T18:56:26Z"
+  "newest": "2026-11-30T21:20:13Z"
  },
  "open-telemetry/opentelemetry-swift": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-26T18:00:23Z"
+  "newest": "2026-11-30T21:39:35Z"
  },
  "open-telemetry/opentelemetry-swift-core": {
   "cursor": null,
@@ -322,27 +322,27 @@
  "open-telemetry/opentelemetry-weaver-packages": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-24T20:46:21Z"
+  "newest": "2026-12-01T04:48:23Z"
  },
  "open-telemetry/opentelemetry.io": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-30T00:43:00Z"
+  "newest": "2026-12-01T03:01:59Z"
  },
  "open-telemetry/otel-arrow": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-27T04:51:44Z"
+  "newest": "2026-11-30T23:28:11Z"
  },
  "open-telemetry/semantic-conventions": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-27T15:24:19Z"
+  "newest": "2026-11-30T17:57:56Z"
  },
  "open-telemetry/semantic-conventions-client-side": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-24T03:50:15Z"
+  "newest": "2026-11-30T20:24:50Z"
  },
  "open-telemetry/semantic-conventions-conformance": {
   "cursor": null,
@@ -367,22 +367,22 @@
  "open-telemetry/shared-workflows": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-29T00:47:14Z"
+  "newest": "2026-11-30T10:01:13Z"
  },
  "open-telemetry/sig-contributor-experience": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-23T09:59:04Z"
+  "newest": "2026-11-30T10:04:05Z"
  },
  "open-telemetry/sig-developer-experience": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-23T17:07:46Z"
+  "newest": "2026-11-30T07:19:41Z"
  },
  "open-telemetry/sig-end-user": {
   "cursor": null,
   "done": true,
-  "newest": "2026-11-24T18:25:20Z"
+  "newest": "2026-11-30T16:49:03Z"
  },
  "open-telemetry/sig-profiling": {
   "cursor": null,

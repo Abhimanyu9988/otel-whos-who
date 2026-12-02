@@ -671,11 +671,6 @@
       "company": "Dynatrace",
       "name": "Evan Bradley",
       "user": "evan-bradley"
-     },
-     {
-      "company": "Elastic",
-      "name": "Michel Laterman",
-      "user": "michel-laterman"
      }
     ],
     "emeritus": [
@@ -702,6 +697,14 @@
       "name": "Srikanth Chekuri",
       "user": "srikanthccv",
       "was": null
+     },
+     {
+      "company": null,
+      "name": "Michel Laterman",
+      "user": "michel-laterman",
+      "was": [
+       "approver"
+      ]
      }
     ],
     "maintainer": [
@@ -11373,13 +11376,13 @@
      "path": "processor/transformprocessor",
      "seekingNew": false,
      "stability": {
-      "beta": [
+      "development": [
+       "profiles"
+      ],
+      "stable": [
        "traces",
        "metrics",
        "logs"
-      ],
-      "development": [
-       "profiles"
       ]
      },
      "teams": [
@@ -16782,7 +16785,7 @@
       "user": "NimrodAvni78"
      },
      {
-      "company": "Isovalent",
+      "company": "Grafana",
       "name": "Rafael Roquetto",
       "user": "rafaelroquetto"
      },
@@ -23601,6 +23604,14 @@
      },
      {
       "company": null,
+      "name": "Pratik Mahalle",
+      "user": "pratik-mahalle",
+      "was": [
+       "triager"
+      ]
+     },
+     {
+      "company": null,
       "name": "Sergey Kanzhelev",
       "user": "SergeyKanzhelev",
       "was": [
@@ -23671,11 +23682,6 @@
       "company": null,
       "name": "Emídio Neto",
       "user": "emdneto"
-     },
-     {
-      "company": "DrDroid",
-      "name": "Pratik Mahalle",
-      "user": "pratik-mahalle"
      },
      {
       "company": "Grafana Labs",

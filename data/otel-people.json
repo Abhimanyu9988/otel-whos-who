@@ -17790,6 +17790,16 @@
      ]
     },
     {
+     "path": "detectors/heroku/",
+     "teams": [
+      "go-approvers"
+     ],
+     "users": [
+      "paulojmdias",
+      "iblancasa"
+     ]
+    },
+    {
      "path": "detectors/hetzner/",
      "teams": [
       "go-approvers"
@@ -23861,7 +23871,7 @@
      },
      {
       "company": "F5",
-      "name": "Laurent Qu&eacute;rel",
+      "name": "Laurent Qu&#xE9;rel",
       "user": "lquerel"
      },
      {
@@ -23870,9 +23880,35 @@
       "user": "utpilla"
      }
     ],
-    "triager": []
+    "triager": [
+     {
+      "company": "Microsoft",
+      "name": "Ben Du",
+      "user": "bendu"
+     },
+     {
+      "company": "F5",
+      "name": "Chanly Ly",
+      "user": "c1ly"
+     },
+     {
+      "company": null,
+      "name": "Dipanshu Singh",
+      "user": "Dipanshusinghh"
+     },
+     {
+      "company": "Microsoft",
+      "name": "Maksat Maratov",
+      "user": "maksmara"
+     },
+     {
+      "company": "Microsoft",
+      "name": "Pierre Mariani",
+      "user": "pmariani"
+     }
+    ]
    },
-   "rolesSource": "README.md",
+   "rolesSource": "CONTRIBUTING.md",
    "sigs": [
     "arrow"
    ],

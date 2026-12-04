@@ -431,6 +431,10 @@
    "company": "Google",
    "name": "Josh Suereth"
   },
+  "laurit": {
+   "company": null,
+   "name": "Lauri Tulmin"
+  },
   "lmolkova": {
    "company": "Google",
    "name": "Liudmila Molkova"
@@ -3458,6 +3462,17 @@
      ]
     },
     {
+     "path": "internal/canonicaljson/",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": [
+      "hilmarf",
+      "jmacd",
+      "MJarmo"
+     ]
+    },
+    {
      "path": "internal/collectd/",
      "teams": [
       "collector-contrib-approvers"
@@ -5357,7 +5372,8 @@
       "TylerHelmuth",
       "ChrsMark",
       "jinja2",
-      "PlateauGao"
+      "PlateauGao",
+      "dashpole"
      ]
     },
     {
@@ -8878,6 +8894,28 @@
      "path": "internal/aws",
      "seekingNew": false,
      "stability": {},
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "type": "internal"
+    },
+    {
+     "class": "internal",
+     "emeritus": [],
+     "hasMetadata": true,
+     "label": "internal/canonicaljson",
+     "owners": [
+      "hilmarf",
+      "jmacd",
+      "MJarmo"
+     ],
+     "path": "internal/canonicaljson",
+     "seekingNew": false,
+     "stability": {
+      "development": [
+       "internal"
+      ]
+     },
      "teams": [
       "collector-contrib-approvers"
      ],
@@ -13070,7 +13108,8 @@
       "TylerHelmuth",
       "ChrsMark",
       "jinja2",
-      "PlateauGao"
+      "PlateauGao",
+      "dashpole"
      ],
      "path": "receiver/kubeletstatsreceiver",
      "seekingNew": false,
@@ -16116,6 +16155,7 @@
      "path": "src/OpenTelemetry.OpAmp.Client/",
      "teams": [],
      "users": [
+      "lachmatt",
       "RassK",
       "stevejgordon"
      ]
@@ -16411,6 +16451,7 @@
      "path": "test/OpenTelemetry.OpAmp.Client.Tests/",
      "teams": [],
      "users": [
+      "lachmatt",
       "RassK",
       "stevejgordon"
      ]
@@ -20297,11 +20338,6 @@
     "approver": [
      {
       "company": null,
-      "name": "James Thompson",
-      "user": "thompson-tomo"
-     },
-     {
-      "company": null,
       "name": "Lukas Hering",
       "user": "herin049"
      },
@@ -20378,6 +20414,11 @@
      }
     ],
     "maintainer": [
+     {
+      "company": null,
+      "name": "James Thompson",
+      "user": "thompson-tomo"
+     },
      {
       "company": "Catchpoint",
       "name": "Serkan Özal",

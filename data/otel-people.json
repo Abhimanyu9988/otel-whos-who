@@ -21095,7 +21095,6 @@
     {
      "path": "*",
      "teams": [
-      "proto-go-approvers",
       "go-approvers"
      ],
      "users": []
@@ -21103,7 +21102,6 @@
     {
      "path": ".github/CODEOWNERS",
      "teams": [
-      "proto-go-maintainers",
       "go-maintainers"
      ],
      "users": []

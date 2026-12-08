@@ -6425,7 +6425,7 @@
      "path": "connector/metricsaslogsconnector",
      "seekingNew": false,
      "stability": {
-      "development": [
+      "alpha": [
        "metrics_to_logs"
       ]
      },
@@ -7564,9 +7564,6 @@
       "beta": [
        "metrics",
        "logs"
-      ],
-      "deprecated": [
-       "traces"
       ]
      },
      "teams": [
@@ -7587,13 +7584,13 @@
      "path": "exporter/splunkhecexporter",
      "seekingNew": false,
      "stability": {
+      "alpha": [
+       "profiles"
+      ],
       "beta": [
        "traces",
        "metrics",
        "logs"
-      ],
-      "development": [
-       "profiles"
       ]
      },
      "teams": [
@@ -17039,6 +17036,11 @@
       "company": null,
       "name": "Aditya Kr. Nayak",
       "user": "Adii-45"
+     },
+     {
+      "company": "Independent",
+      "name": "Aditya Reddy",
+      "user": "adityareddy-dev"
      }
     ]
    },
@@ -25444,6 +25446,15 @@
     },
     {
      "path": ".github/workflows/instruction-audit*",
+     "teams": [
+      "shared-workflows-approvers"
+     ],
+     "users": [
+      "trask"
+     ]
+    },
+    {
+     "path": ".github/workflows/shared/instruction-audit-worker.md",
      "teams": [
       "shared-workflows-approvers"
      ],

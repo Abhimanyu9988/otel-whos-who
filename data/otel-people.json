@@ -331,9 +331,49 @@
  ],
  "orgWide": true,
  "peopleMeta": {
+  "AlexanderWert": {
+   "company": null,
+   "name": null
+  },
+  "AndrejKiri": {
+   "company": null,
+   "name": null
+  },
+  "ArielDemarco": {
+   "company": null,
+   "name": null
+  },
+  "ChrisLightfootWild": {
+   "company": null,
+   "name": null
+  },
   "ChrsMark": {
    "company": "Elastic",
    "name": "Christos Markou"
+  },
+  "EzzioMoreira": {
+   "company": null,
+   "name": null
+  },
+  "GregMefford": {
+   "company": null,
+   "name": null
+  },
+  "JakeDern": {
+   "company": null,
+   "name": null
+  },
+  "JamieDanielson": {
+   "company": null,
+   "name": null
+  },
+  "Kielek": {
+   "company": null,
+   "name": null
+  },
+  "LikeTheSalad": {
+   "company": null,
+   "name": null
   },
   "MovieStoreGuy": {
    "company": "Splunk",
@@ -343,21 +383,89 @@
    "company": "Splunk",
    "name": "Tyler Yahn"
   },
+  "Msksgm": {
+   "company": null,
+   "name": null
+  },
+  "NameHaibinZhang": {
+   "company": null,
+   "name": null
+  },
+  "Nevay": {
+   "company": null,
+   "name": null
+  },
+  "NimrodAvni78": {
+   "company": null,
+   "name": null
+  },
   "Oberon00": {
    "company": "Dynatrace",
    "name": "Christian Neumüller"
+  },
+  "SergeyKleyman": {
+   "company": null,
+   "name": null
+  },
+  "ThomsonTan": {
+   "company": null,
+   "name": null
+  },
+  "TommyCpp": {
+   "company": null,
+   "name": null
   },
   "TylerHelmuth": {
    "company": "Grafana Labs",
    "name": "Tyler Helmuth"
   },
+  "XSAM": {
+   "company": null,
+   "name": null
+  },
+  "aabmass": {
+   "company": null,
+   "name": null
+  },
+  "aalexand": {
+   "company": null,
+   "name": null
+  },
+  "adrielp": {
+   "company": null,
+   "name": null
+  },
+  "agagniere": {
+   "company": null,
+   "name": null
+  },
+  "alanwest": {
+   "company": null,
+   "name": null
+  },
+  "albertlockett": {
+   "company": null,
+   "name": null
+  },
   "alolita": {
    "company": "Apple",
    "name": "Alolita Sharma"
   },
+  "amazingakai": {
+   "company": null,
+   "name": null
+  },
+  "amy-super": {
+   "company": null,
+   "name": null
+  },
   "andrzej-stencel": {
    "company": "Elastic",
    "name": "Andrzej Stencel"
+  },
+  "andykellr": {
+   "company": null,
+   "name": null
   },
   "arminru": {
    "company": "Dynatrace",
@@ -371,6 +479,26 @@
    "company": "Honeycomb",
    "name": "Austin Parker"
   },
+  "avillela": {
+   "company": null,
+   "name": null
+  },
+  "basti1302": {
+   "company": "Dash0",
+   "name": "Bastian Krol"
+  },
+  "bidetofevil": {
+   "company": "Palo Alto Networks",
+   "name": "Hanson Ho"
+  },
+  "bjandras": {
+   "company": null,
+   "name": null
+  },
+  "bobstrecansky": {
+   "company": null,
+   "name": null
+  },
   "bogdandrutu": {
    "company": "Snowflake",
    "name": "Bogdan Drutu"
@@ -379,9 +507,33 @@
    "company": "Google",
    "name": "Braydon Kains"
   },
+  "breedx-splk": {
+   "company": null,
+   "name": null
+  },
+  "brettmc": {
+   "company": null,
+   "name": null
+  },
+  "bryannaegele": {
+   "company": null,
+   "name": null
+  },
+  "bryce-b": {
+   "company": null,
+   "name": null
+  },
   "carlosalberto": {
    "company": "Dash0",
    "name": "Carlos Alberto Cortez"
+  },
+  "chalin": {
+   "company": null,
+   "name": null
+  },
+  "christos68k": {
+   "company": null,
+   "name": null
   },
   "cijothomas": {
    "company": "Microsoft",
@@ -391,17 +543,57 @@
    "company": "Grafana Labs",
    "name": "Alex Boten"
   },
+  "cyrille-leclerc": {
+   "company": null,
+   "name": null
+  },
+  "damemi": {
+   "company": null,
+   "name": "Mike Dame"
+  },
   "danielgblanco": {
    "company": "New Relic",
    "name": "Daniel Gomez Blanco"
+  },
+  "darccio": {
+   "company": null,
+   "name": null
   },
   "dashpole": {
    "company": "Google",
    "name": "David Ashpole"
   },
+  "david-luna": {
+   "company": null,
+   "name": null
+  },
+  "dazuma": {
+   "company": null,
+   "name": null
+  },
+  "dbarker": {
+   "company": null,
+   "name": null
+  },
+  "didiViking": {
+   "company": null,
+   "name": null
+  },
+  "dmathieu": {
+   "company": null,
+   "name": null
+  },
   "dmitryax": {
    "company": "Splunk",
    "name": "Dmitry Anoshin"
+  },
+  "douglascamata": {
+   "company": null,
+   "name": null
+  },
+  "drewrelmas": {
+   "company": null,
+   "name": null
   },
   "dyladan": {
    "company": "Dynatrace",
@@ -411,17 +603,109 @@
    "company": "Elastic",
    "name": "Edmo Vamerlatti Costa"
   },
+  "emdneto": {
+   "company": null,
+   "name": null
+  },
+  "esigo": {
+   "company": null,
+   "name": "Ehsan Saei"
+  },
   "evan-bradley": {
    "company": "Dynatrace",
    "name": "Evan Bradley"
+  },
+  "fabled": {
+   "company": null,
+   "name": null
+  },
+  "fbogsany": {
+   "company": null,
+   "name": null
+  },
+  "felixge": {
+   "company": null,
+   "name": null
+  },
+  "florianl": {
+   "company": "Datadog",
+   "name": "Florian Lehner"
+  },
+  "fractalwrench": {
+   "company": "Palo Alto Networks",
+   "name": "Jamie Lynch"
+  },
+  "frzifus": {
+   "company": null,
+   "name": null
+  },
+  "grcevski": {
+   "company": null,
+   "name": null
+  },
+  "gshriver": {
+   "company": null,
+   "name": null
+  },
+  "herin049": {
+   "company": null,
+   "name": null
+  },
+  "immavalls": {
+   "company": null,
+   "name": null
+  },
+  "inge4pres": {
+   "company": null,
+   "name": null
+  },
+  "intuibase": {
+   "company": null,
+   "name": null
   },
   "jack-berg": {
    "company": "Grafana Labs",
    "name": "Jack Berg"
   },
+  "jaronoff97": {
+   "company": "Cribl",
+   "name": "Jacob Aronoff"
+  },
+  "jaydeluca": {
+   "company": "Grafana Labs",
+   "name": "Jay DeLuca"
+  },
+  "jerbly": {
+   "company": null,
+   "name": null
+  },
+  "jhalliday": {
+   "company": null,
+   "name": null
+  },
+  "jkwatson": {
+   "company": null,
+   "name": null
+  },
   "jmacd": {
    "company": "Microsoft",
    "name": "Joshua MacDonald"
+  },
+  "jmw51798": {
+   "company": null,
+   "name": null
+  },
+  "joaopgrassi": {
+   "company": null,
+   "name": null
+  },
+  "joaquin-diaz": {
+   "company": "Palo Alto Networks",
+   "name": "Joaquín Díaz"
+  },
+  "johannaojeling": {
+   "company": null,
+   "name": null
   },
   "jpkrohling": {
    "company": "OllyGarden",
@@ -431,13 +715,57 @@
    "company": "Google",
    "name": "Josh Suereth"
   },
+  "julianocosta89": {
+   "company": null,
+   "name": null
+  },
+  "kakkoyun": {
+   "company": null,
+   "name": null
+  },
+  "kamphaus": {
+   "company": null,
+   "name": null
+  },
+  "katzchang": {
+   "company": null,
+   "name": null
+  },
+  "kaylareopelle": {
+   "company": null,
+   "name": null
+  },
+  "kmos": {
+   "company": null,
+   "name": null
+  },
+  "kohbis": {
+   "company": null,
+   "name": null
+  },
+  "lalitb": {
+   "company": null,
+   "name": null
+  },
   "laurit": {
    "company": null,
    "name": "Lauri Tulmin"
   },
+  "legendecas": {
+   "company": null,
+   "name": null
+  },
   "lmolkova": {
    "company": "Google",
    "name": "Liudmila Molkova"
+  },
+  "lquerel": {
+   "company": null,
+   "name": null
+  },
+  "lucacavenaghi97": {
+   "company": null,
+   "name": null
   },
   "lzchen": {
    "company": "Microsoft",
@@ -447,25 +775,129 @@
    "company": "Oracle",
    "name": "Marc Alff"
   },
+  "mariomac": {
+   "company": null,
+   "name": null
+  },
+  "martincostello": {
+   "company": null,
+   "name": null
+  },
+  "martinkuba": {
+   "company": null,
+   "name": null
+  },
   "maryliag": {
    "company": "Grafana Labs",
    "name": "Marylia Gutierrez"
+  },
+  "michaelbushe": {
+   "company": null,
+   "name": null
+  },
+  "mmanciop": {
+   "company": null,
+   "name": null
+  },
+  "mmat11": {
+   "company": null,
+   "name": null
+  },
+  "mowies": {
+   "company": null,
+   "name": null
   },
   "mtwo": {
    "company": "Splunk",
    "name": "Morgan McLean"
   },
+  "mwear": {
+   "company": null,
+   "name": null
+  },
   "mx-psi": {
    "company": "Datadog",
    "name": "Pablo Baeyens"
+  },
+  "nachoBonafonte": {
+   "company": null,
+   "name": null
+  },
+  "nrcventura": {
+   "company": null,
+   "name": null
+  },
+  "overbalance": {
+   "company": "Palo Alto Networks",
+   "name": "Jared Freeze"
+  },
+  "pavolloffay": {
+   "company": null,
+   "name": null
+  },
+  "pdelewski": {
+   "company": null,
+   "name": null
   },
   "pellared": {
    "company": "Splunk",
    "name": "Robert Pająk"
   },
+  "pichlermarc": {
+   "company": null,
+   "name": null
+  },
+  "ps48": {
+   "company": null,
+   "name": null
+  },
+  "rafaelroquetto": {
+   "company": null,
+   "name": null
+  },
+  "rajkumar-rangaraj": {
+   "company": null,
+   "name": null
+  },
+  "ralf0131": {
+   "company": null,
+   "name": null
+  },
+  "reese-lee": {
+   "company": null,
+   "name": null
+  },
   "reyang": {
    "company": "Microsoft",
    "name": "Reiley Yang"
+  },
+  "robbkidd": {
+   "company": null,
+   "name": null
+  },
+  "robert-northmind": {
+   "company": null,
+   "name": null
+  },
+  "robertlaurin": {
+   "company": null,
+   "name": null
+  },
+  "rrschulze": {
+   "company": null,
+   "name": null
+  },
+  "scottgerring": {
+   "company": null,
+   "name": null
+  },
+  "serkan-ozal": {
+   "company": null,
+   "name": null
+  },
+  "sjs994": {
+   "company": null,
+   "name": null
   },
   "songy23": {
    "company": "Datadog",
@@ -475,9 +907,21 @@
    "company": "Bronto",
    "name": "Severin Neumann"
   },
+  "swiatekm": {
+   "company": null,
+   "name": null
+  },
   "tedsuo": {
    "company": "Grafana Labs",
    "name": "Ted Young"
+  },
+  "thompson-tomo": {
+   "company": null,
+   "name": null
+  },
+  "tiffany76": {
+   "company": null,
+   "name": null
   },
   "tigrannajaryan": {
    "company": "Splunk",
@@ -487,9 +931,69 @@
    "company": "Microsoft",
    "name": "Trask Stalnaker"
   },
+  "trentm": {
+   "company": "Elastic",
+   "name": "Trent Mick"
+  },
   "tsloughter": {
    "company": "MyDecisiveAI",
    "name": "Tristan Sloughter"
+  },
+  "txabman42": {
+   "company": null,
+   "name": null
+  },
+  "tylerbenson": {
+   "company": null,
+   "name": null
+  },
+  "utpilla": {
+   "company": null,
+   "name": null
+  },
+  "vitorvasc": {
+   "company": null,
+   "name": null
+  },
+  "wolfgangcodes": {
+   "company": null,
+   "name": null
+  },
+  "wpessers": {
+   "company": null,
+   "name": null
+  },
+  "x1unix": {
+   "company": "Grafana Labs",
+   "name": "Denys Sedchenko"
+  },
+  "xrmx": {
+   "company": null,
+   "name": null
+  },
+  "xuan-cao-swi": {
+   "company": null,
+   "name": null
+  },
+  "y1yang0": {
+   "company": null,
+   "name": null
+  },
+  "ymotongpoo": {
+   "company": null,
+   "name": null
+  },
+  "yonch": {
+   "company": null,
+   "name": null
+  },
+  "yordis": {
+   "company": null,
+   "name": null
+  },
+  "zacharycmontoya": {
+   "company": "Datadog",
+   "name": "Zach Montoya"
   }
  },
  "repos": [
@@ -23365,7 +23869,7 @@
      "users": []
     },
     {
-     "path": "content/en/docs/platforms/client-apps/android",
+     "path": "content/en/docs/platforms/client-apps/android.md",
      "teams": [
       "android-approvers"
      ],
@@ -23463,6 +23967,13 @@
      "teams": [
       "ruby-approvers",
       "ruby-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
+     "path": "content/en/docs/languages/kotlin",
+     "teams": [
+      "kotlin-approvers"
      ],
      "users": []
     },
@@ -25581,6 +26092,15 @@
     },
     {
      "path": ".github/workflows/pull-request-dashboard-deploy-webhook.yml",
+     "teams": [
+      "shared-workflows-approvers"
+     ],
+     "users": [
+      "trask"
+     ]
+    },
+    {
+     "path": ".github/workflows/pull-request-dashboard-review*.yml",
      "teams": [
       "shared-workflows-approvers"
      ],

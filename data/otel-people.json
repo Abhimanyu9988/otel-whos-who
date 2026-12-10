@@ -368,8 +368,8 @@
    "name": null
   },
   "Kielek": {
-   "company": null,
-   "name": null
+   "company": "Splunk",
+   "name": "Piotr Kiełkowicz"
   },
   "LikeTheSalad": {
    "company": null,
@@ -393,7 +393,7 @@
   },
   "Nevay": {
    "company": null,
-   "name": null
+   "name": "Tobias Bachert"
   },
   "NimrodAvni78": {
    "company": null,
@@ -453,7 +453,7 @@
   },
   "amazingakai": {
    "company": null,
-   "name": null
+   "name": "Azhar Momin"
   },
   "amy-super": {
    "company": null,
@@ -512,8 +512,8 @@
    "name": null
   },
   "brettmc": {
-   "company": null,
-   "name": null
+   "company": "Deakin University",
+   "name": "Brett McBride"
   },
   "bryannaegele": {
    "company": null,
@@ -564,8 +564,8 @@
    "name": "David Ashpole"
   },
   "david-luna": {
-   "company": null,
-   "name": null
+   "company": "Elastic",
+   "name": "David Luna"
   },
   "dazuma": {
    "company": null,
@@ -716,8 +716,8 @@
    "name": "Josh Suereth"
   },
   "julianocosta89": {
-   "company": null,
-   "name": null
+   "company": "Dash0",
+   "name": "Juliano Costa"
   },
   "kakkoyun": {
    "company": null,
@@ -725,7 +725,7 @@
   },
   "kamphaus": {
    "company": null,
-   "name": null
+   "name": "Christophe Kamphaus"
   },
   "katzchang": {
    "company": null,
@@ -764,8 +764,8 @@
    "name": null
   },
   "lucacavenaghi97": {
-   "company": null,
-   "name": null
+   "company": "Akamas",
+   "name": "Luca Cavenaghi"
   },
   "lzchen": {
    "company": "Microsoft",
@@ -804,8 +804,8 @@
    "name": null
   },
   "mowies": {
-   "company": null,
-   "name": null
+   "company": "Dynatrace",
+   "name": "Moritz Wiesinger"
   },
   "mtwo": {
    "company": "Splunk",
@@ -824,8 +824,8 @@
    "name": null
   },
   "nrcventura": {
-   "company": null,
-   "name": null
+   "company": "New Relic",
+   "name": "Chris Ventura"
   },
   "overbalance": {
    "company": "Palo Alto Networks",
@@ -860,8 +860,8 @@
    "name": null
   },
   "ralf0131": {
-   "company": null,
-   "name": null
+   "company": "Alibaba Cloud",
+   "name": "Huxing Zhang"
   },
   "reese-lee": {
    "company": null,
@@ -920,8 +920,8 @@
    "name": null
   },
   "tiffany76": {
-   "company": null,
-   "name": null
+   "company": "Grafana Labs",
+   "name": "Tiffany Hrabusa"
   },
   "tigrannajaryan": {
    "company": "Splunk",
@@ -968,8 +968,8 @@
    "name": "Denys Sedchenko"
   },
   "xrmx": {
-   "company": null,
-   "name": null
+   "company": "Elastic",
+   "name": "Riccardo Magliocchetti"
   },
   "xuan-cao-swi": {
    "company": null,
@@ -19361,7 +19361,6 @@
      "teams": [],
      "users": [
       "jackshirazi",
-      "jonaskunz",
       "sylvainjuge"
      ]
     },
@@ -19370,7 +19369,6 @@
      "teams": [],
      "users": [
       "jackshirazi",
-      "jonaskunz",
       "sylvainjuge"
      ]
     },
@@ -22198,11 +22196,6 @@
       "user": "MikeGoldsmith"
      },
      {
-      "company": "Cisco",
-      "name": "Keith Decker",
-      "user": "keith-decker"
-     },
-     {
       "company": "Microsoft",
       "name": "Leighton Chen",
       "user": "lzchen"
@@ -22213,7 +22206,16 @@
       "user": "rads-1996"
      }
     ],
-    "emeritus": [],
+    "emeritus": [
+     {
+      "company": null,
+      "name": "Keith Decker",
+      "user": "keith-decker",
+      "was": [
+       "approver"
+      ]
+     }
+    ],
     "maintainer": [
      {
       "company": "Microsoft",

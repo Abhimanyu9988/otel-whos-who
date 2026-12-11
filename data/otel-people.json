@@ -424,8 +424,8 @@
    "name": null
   },
   "aabmass": {
-   "company": null,
-   "name": null
+   "company": "Google",
+   "name": "Aaron Abbott"
   },
   "aalexand": {
    "company": null,
@@ -580,11 +580,11 @@
    "name": null
   },
   "dmathieu": {
-   "company": null,
-   "name": null
+   "company": "Elastic",
+   "name": "Damien Mathieu"
   },
   "dmitryax": {
-   "company": "Splunk",
+   "company": "ResolveAI",
    "name": "Dmitry Anoshin"
   },
   "douglascamata": {
@@ -617,7 +617,7 @@
   },
   "fabled": {
    "company": null,
-   "name": null
+   "name": "Timo Teräs"
   },
   "fbogsany": {
    "company": null,
@@ -705,7 +705,7 @@
   },
   "johannaojeling": {
    "company": null,
-   "name": null
+   "name": "Johanna Öjeling"
   },
   "jpkrohling": {
    "company": "OllyGarden",
@@ -1510,6 +1510,11 @@
       "company": "Independent",
       "name": "Aditya Reddy",
       "user": "adityareddy-dev"
+     },
+     {
+      "company": "Microsoft",
+      "name": "Hector Hernandez",
+      "user": "hectorhdzg"
      },
      {
       "company": "Datadog",
@@ -2632,8 +2637,8 @@
       "user": "bogdandrutu"
      },
      {
-      "company": "Splunk",
-      "name": "Dmitrii Anoshin",
+      "company": "ResolveAI",
+      "name": "Dmitry Anoshin",
       "user": "dmitryax"
      },
      {
@@ -8967,7 +8972,6 @@
     {
      "class": "extension",
      "emeritus": [
-      "m1rp",
       "cemdk"
      ],
      "hasMetadata": true,
@@ -15385,8 +15389,8 @@
       "user": "ChrsMark"
      },
      {
-      "company": "Splunk",
-      "name": "Dmitrii Anoshin",
+      "company": "ResolveAI",
+      "name": "Dmitry Anoshin",
       "user": "dmitryax"
      },
      {
@@ -15450,6 +15454,11 @@
       "company": "Grafana Labs",
       "name": "George Krajcsovits",
       "user": "krajorama"
+     },
+     {
+      "company": "Independent",
+      "name": "Harshit Kushwaha",
+      "user": "harshitt13"
      },
      {
       "company": "Sumo Logic",
@@ -15716,8 +15725,8 @@
       "user": "dmathieu"
      },
      {
-      "company": "Splunk",
-      "name": "Dmitrii Anoshin",
+      "company": "ResolveAI",
+      "name": "Dmitry Anoshin",
       "user": "dmitryax"
      },
      {
@@ -18397,6 +18406,16 @@
      ]
     },
     {
+     "path": "detectors/oraclecloud/",
+     "teams": [
+      "go-approvers"
+     ],
+     "users": [
+      "dashpole",
+      "geekdave"
+     ]
+    },
+    {
      "path": "detectors/kubeadm/",
      "teams": [
       "go-approvers"
@@ -18964,8 +18983,8 @@
     ],
     "maintainer": [
      {
-      "company": "Splunk",
-      "name": "Dmitrii Anoshin",
+      "company": "ResolveAI",
+      "name": "Dmitry Anoshin",
       "user": "dmitryax"
      },
      {
@@ -23922,8 +23941,7 @@
     {
      "path": "content/en/docs/languages/go",
      "teams": [
-      "go-approvers",
-      "go-instrumentation-approvers"
+      "go-approvers"
      ],
      "users": []
     },
@@ -24011,7 +24029,15 @@
      "path": "content/en/docs/zero-code/go",
      "teams": [
       "go-approvers",
-      "go-instrumentation-approvers"
+      "go-compile-instrumentation-approvers"
+     ],
+     "users": []
+    },
+    {
+     "path": "content/en/docs/zero-code/go/autosdk.md",
+     "teams": [
+      "go-approvers",
+      "ebpf-instrumentation-approvers"
      ],
      "users": []
     },
@@ -25901,6 +25927,33 @@
      ],
      "users": [
       "codeboten"
+     ]
+    },
+    {
+     "path": "ci-rerun/**",
+     "teams": [
+      "shared-workflows-approvers"
+     ],
+     "users": [
+      "trask"
+     ]
+    },
+    {
+     "path": ".github/scripts/ci-rerun/**",
+     "teams": [
+      "shared-workflows-approvers"
+     ],
+     "users": [
+      "trask"
+     ]
+    },
+    {
+     "path": ".github/workflows/ci-rerun*.yml",
+     "teams": [
+      "shared-workflows-approvers"
+     ],
+     "users": [
+      "trask"
      ]
     },
     {

@@ -336,8 +336,8 @@
    "name": null
   },
   "AndrejKiri": {
-   "company": null,
-   "name": null
+   "company": "Grafana Labs",
+   "name": "Andrej Kiripolsky"
   },
   "ArielDemarco": {
    "company": null,
@@ -776,8 +776,8 @@
    "name": "Marc Alff"
   },
   "mariomac": {
-   "company": null,
-   "name": null
+   "company": "Grafana Labs",
+   "name": "Mario Macías"
   },
   "martincostello": {
    "company": null,
@@ -876,8 +876,8 @@
    "name": null
   },
   "robert-northmind": {
-   "company": null,
-   "name": null
+   "company": "Grafana Labs",
+   "name": "Robert Magnusson"
   },
   "robertlaurin": {
    "company": null,
@@ -20177,6 +20177,14 @@
      "users": [
       "eternalcuriouslearner",
       "jacksonweber"
+     ]
+    },
+    {
+     "path": "packages/instrumentation-beeai",
+     "teams": [],
+     "users": [
+      "psx95",
+      "JacksonWeber"
      ]
     },
     {

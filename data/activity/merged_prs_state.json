@@ -62,7 +62,7 @@
  "open-telemetry/opentelemetry-collector-contrib": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-11T23:58:22Z"
+  "newest": "2026-12-12T07:04:39Z"
  },
  "open-telemetry/opentelemetry-collector-releases": {
   "cursor": null,
@@ -112,7 +112,7 @@
  "open-telemetry/opentelemetry-ebpf-instrumentation": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-12T00:01:56Z"
+  "newest": "2026-12-12T19:08:04Z"
  },
  "open-telemetry/opentelemetry-ebpf-profiler": {
   "cursor": null,
@@ -122,7 +122,7 @@
  "open-telemetry/opentelemetry-ecosystem-explorer": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-12T02:55:13Z"
+  "newest": "2026-12-12T23:29:55Z"
  },
  "open-telemetry/opentelemetry-erlang": {
   "cursor": null,
@@ -172,7 +172,7 @@
  "open-telemetry/opentelemetry-helm-charts": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-11T14:08:23Z"
+  "newest": "2026-12-12T06:47:42Z"
  },
  "open-telemetry/opentelemetry-injector": {
   "cursor": null,
@@ -182,7 +182,7 @@
  "open-telemetry/opentelemetry-java": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-11T22:32:34Z"
+  "newest": "2026-12-13T03:50:39Z"
  },
  "open-telemetry/opentelemetry-java-contrib": {
   "cursor": null,
@@ -197,32 +197,32 @@
  "open-telemetry/opentelemetry-java-instrumentation": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-12T00:15:15Z"
+  "newest": "2026-12-12T16:59:16Z"
  },
  "open-telemetry/opentelemetry-js": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-11T17:34:37Z"
+  "newest": "2026-12-13T04:58:27Z"
  },
  "open-telemetry/opentelemetry-js-contrib": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-11T22:53:53Z"
+  "newest": "2026-12-13T05:24:52Z"
  },
  "open-telemetry/opentelemetry-kotlin": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-11T13:14:35Z"
+  "newest": "2026-12-13T02:34:39Z"
  },
  "open-telemetry/opentelemetry-lambda": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-10T16:05:32Z"
+  "newest": "2026-12-13T00:32:12Z"
  },
  "open-telemetry/opentelemetry-operator": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-11T10:27:50Z"
+  "newest": "2026-12-12T21:26:47Z"
  },
  "open-telemetry/opentelemetry-packaging": {
   "cursor": null,
@@ -232,12 +232,12 @@
  "open-telemetry/opentelemetry-php": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-11T20:04:13Z"
+  "newest": "2026-12-13T03:01:35Z"
  },
  "open-telemetry/opentelemetry-php-contrib": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-11T11:35:32Z"
+  "newest": "2026-12-13T03:01:08Z"
  },
  "open-telemetry/opentelemetry-php-distro": {
   "cursor": null,
@@ -272,7 +272,7 @@
  "open-telemetry/opentelemetry-python-contrib": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-11T14:40:37Z"
+  "newest": "2026-12-12T12:43:32Z"
  },
  "open-telemetry/opentelemetry-python-genai": {
   "cursor": null,
@@ -312,7 +312,7 @@
  "open-telemetry/opentelemetry-swift": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-10T08:03:04Z"
+  "newest": "2026-12-12T09:23:15Z"
  },
  "open-telemetry/opentelemetry-swift-core": {
   "cursor": null,
@@ -322,12 +322,12 @@
  "open-telemetry/opentelemetry-weaver-packages": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-12T00:28:46Z"
+  "newest": "2026-12-12T20:53:35Z"
  },
  "open-telemetry/opentelemetry.io": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-12T01:58:15Z"
+  "newest": "2026-12-13T04:06:47Z"
  },
  "open-telemetry/otel-arrow": {
   "cursor": null,
@@ -347,7 +347,7 @@
  "open-telemetry/semantic-conventions-conformance": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-12T01:09:11Z"
+  "newest": "2026-12-12T20:57:48Z"
  },
  "open-telemetry/semantic-conventions-genai": {
   "cursor": null,
@@ -367,7 +367,7 @@
  "open-telemetry/shared-workflows": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-12T01:12:09Z"
+  "newest": "2026-12-12T19:07:35Z"
  },
  "open-telemetry/sig-contributor-experience": {
   "cursor": null,
@@ -397,6 +397,6 @@
  "open-telemetry/weaver": {
   "cursor": null,
   "done": true,
-  "newest": "2026-12-11T15:55:24Z"
+  "newest": "2026-12-12T19:49:49Z"
  }
 }

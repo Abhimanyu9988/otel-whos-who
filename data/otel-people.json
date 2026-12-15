@@ -10,7 +10,7 @@
     },
     {
      "company": "New Relic",
-     "name": "Daniel Gomez Blanco",
+     "name": "Dan Gomez Blanco",
      "termEnd": "October 2028",
      "user": "danielgblanco"
     },
@@ -508,8 +508,8 @@
    "name": "Braydon Kains"
   },
   "breedx-splk": {
-   "company": null,
-   "name": null
+   "company": "Splunk",
+   "name": "Jason Plumb"
   },
   "brettmc": {
    "company": "Deakin University",
@@ -553,7 +553,7 @@
   },
   "danielgblanco": {
    "company": "New Relic",
-   "name": "Daniel Gomez Blanco"
+   "name": "Dan Gomez Blanco"
   },
   "darccio": {
    "company": null,
@@ -780,8 +780,8 @@
    "name": "Mario Macías"
   },
   "martincostello": {
-   "company": null,
-   "name": null
+   "company": "Grafana Labs",
+   "name": "Martin Costello"
   },
   "martinkuba": {
    "company": null,
@@ -4702,6 +4702,18 @@
      ]
     },
     {
+     "path": "processor/filterprocessor/xfilterprocessor/",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": [
+      "TylerHelmuth",
+      "evan-bradley",
+      "edmocosta",
+      "bogdandrutu"
+     ]
+    },
+    {
      "path": "processor/genainormalizerprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -5211,8 +5223,8 @@
       "collector-contrib-approvers"
      ],
      "users": [
-      "colelaven",
-      "ishleenk17"
+      "ishleenk17",
+      "dyl10s"
      ]
     },
     {
@@ -5992,8 +6004,8 @@
       "collector-contrib-approvers"
      ],
      "users": [
-      "colelaven",
-      "ishleenk17"
+      "ishleenk17",
+      "dyl10s"
      ]
     },
     {
@@ -10905,6 +10917,31 @@
      "type": "processor"
     },
     {
+     "class": "pkg",
+     "emeritus": [
+      "boostchicken"
+     ],
+     "hasMetadata": true,
+     "label": "processor/filterprocessor/xfilter",
+     "owners": [
+      "TylerHelmuth",
+      "evan-bradley",
+      "edmocosta",
+      "bogdandrutu"
+     ],
+     "path": "processor/filterprocessor/xfilterprocessor",
+     "seekingNew": false,
+     "stability": {
+      "development": [
+       "profiles"
+      ]
+     },
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "type": "processor"
+    },
+    {
      "class": "processor",
      "emeritus": [],
      "hasMetadata": true,
@@ -12086,13 +12123,14 @@
     {
      "class": "receiver",
      "emeritus": [
-      "djaglowski"
+      "djaglowski",
+      "colelaven"
      ],
      "hasMetadata": true,
      "label": "receiver/apache",
      "owners": [
-      "colelaven",
-      "ishleenk17"
+      "ishleenk17",
+      "dyl10s"
      ],
      "path": "receiver/apachereceiver",
      "seekingNew": false,
@@ -13845,13 +13883,14 @@
     {
      "class": "receiver",
      "emeritus": [
-      "djaglowski"
+      "djaglowski",
+      "colelaven"
      ],
      "hasMetadata": true,
      "label": "receiver/nginx",
      "owners": [
-      "colelaven",
-      "ishleenk17"
+      "ishleenk17",
+      "dyl10s"
      ],
      "path": "receiver/nginxreceiver",
      "seekingNew": false,
@@ -24379,6 +24418,13 @@
      ]
     },
     {
+     "path": "Cargo.lock",
+     "teams": [
+      "arrow-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "/CODEOWNERS",
      "teams": [],
      "users": [
@@ -25769,6 +25815,11 @@
       "company": "Google",
       "name": "Aaron Abbott",
       "user": "aabmass"
+     },
+     {
+      "company": "Independent",
+      "name": "Aditya Reddy",
+      "user": "adityareddy-dev"
      },
      {
       "company": "Pydantic",

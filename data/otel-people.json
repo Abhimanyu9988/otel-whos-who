@@ -10746,10 +10746,12 @@
      "path": "processor/awsecsattributesprocessor",
      "seekingNew": false,
      "stability": {
-      "development": [
+      "alpha": [
        "logs",
        "metrics",
-       "traces",
+       "traces"
+      ],
+      "development": [
        "profiles"
       ]
      },
@@ -17543,6 +17545,16 @@
    "roles": {
     "approver": [
      {
+      "company": null,
+      "name": "Aditya Kr. Nayak",
+      "user": "Adii-45"
+     },
+     {
+      "company": "Independent",
+      "name": "Aditya Reddy",
+      "user": "adityareddy-dev"
+     },
+     {
       "company": "Grafana Labs",
       "name": "Marylia Gutierrez",
       "user": "maryliag"
@@ -17583,18 +17595,7 @@
       "user": "lucacavenaghi97"
      }
     ],
-    "triager": [
-     {
-      "company": null,
-      "name": "Aditya Kr. Nayak",
-      "user": "Adii-45"
-     },
-     {
-      "company": "Independent",
-      "name": "Aditya Reddy",
-      "user": "adityareddy-dev"
-     }
-    ]
+    "triager": []
    },
    "rolesSource": "README.md",
    "sigs": [],
@@ -19952,7 +19953,7 @@
       "user": "david-luna"
      },
      {
-      "company": "Honeycomb",
+      "company": "OllyGarden",
       "name": "Jamie Danielson",
       "user": "JamieDanielson"
      },
@@ -20644,7 +20645,7 @@
       "user": "david-luna"
      },
      {
-      "company": "Honeycomb",
+      "company": "OllyGarden",
       "name": "Jamie Danielson",
       "user": "JamieDanielson"
      },
@@ -23476,6 +23477,28 @@
     {
      "path": "*",
      "teams": [
+      "zig-approvers"
+     ],
+     "users": []
+    }
+   ],
+   "codeownersFile": ".github/CODEOWNERS",
+   "componentOwners": [],
+   "description": null,
+   "repo": "open-telemetry/opentelemetry-zig",
+   "roles": null,
+   "rolesSource": null,
+   "sigs": [
+    "zig-sdk"
+   ],
+   "teams": {}
+  },
+  {
+   "branch": "main",
+   "codeowners": [
+    {
+     "path": "*",
+     "teams": [
       "docs-approvers"
      ],
      "users": []
@@ -25417,38 +25440,6 @@
      "users": []
     },
     {
-     "path": "/docs/mainframe",
-     "teams": [
-      "specs-semconv-approvers",
-      "semconv-mainframe-approvers"
-     ],
-     "users": []
-    },
-    {
-     "path": "/model/mainframe",
-     "teams": [
-      "specs-semconv-approvers",
-      "semconv-mainframe-approvers"
-     ],
-     "users": []
-    },
-    {
-     "path": "/docs/zos",
-     "teams": [
-      "specs-semconv-approvers",
-      "semconv-mainframe-approvers"
-     ],
-     "users": []
-    },
-    {
-     "path": "/model/zos",
-     "teams": [
-      "specs-semconv-approvers",
-      "semconv-mainframe-approvers"
-     ],
-     "users": []
-    },
-    {
      "path": "/model/service/",
      "teams": [
       "specs-semconv-approvers",
@@ -25757,7 +25748,13 @@
    "description": null,
    "repo": "open-telemetry/semantic-conventions-conformance",
    "roles": {
-    "approver": [],
+    "approver": [
+     {
+      "company": "Independent",
+      "name": "Aditya Reddy",
+      "user": "adityareddy-dev"
+     }
+    ],
     "emeritus": [],
     "maintainer": [
      {
@@ -26967,8 +26964,8 @@
    },
    "tcSponsors": [
     {
-     "level": "guiding",
-     "user": "tbd"
+     "level": "escalating",
+     "user": "lmolkova"
     }
    ]
   },
@@ -27056,8 +27053,8 @@
    },
    "tcSponsors": [
     {
-     "level": "tbd",
-     "user": "tbd"
+     "level": "escalating",
+     "user": "carlosalberto"
     }
    ]
   },
@@ -27367,7 +27364,7 @@
    "tcSponsors": [
     {
      "level": "escalating",
-     "user": "tbd"
+     "user": "jmacd"
     }
    ]
   },
@@ -27670,6 +27667,29 @@
   },
   {
    "category": "implementation",
+   "gcLiaison": "jsuereth",
+   "id": "zig-sdk",
+   "meeting": "Wednesday at 08:00 PT",
+   "name": "Zig: SDK",
+   "notes": "https://docs.google.com/document/d/1ls14-vZdXcR3o_3WiFYwAPGIwjPkRgMsaKsc2ReeWWo",
+   "parent": "none",
+   "repos": [
+    "open-telemetry/opentelemetry-zig"
+   ],
+   "roadmap": null,
+   "slack": {
+    "id": "C0B4RTXTBEV",
+    "name": "#otel-zig"
+   },
+   "tcSponsors": [
+    {
+     "level": "escalating",
+     "user": "jmacd"
+    }
+   ]
+  },
+  {
+   "category": "implementation",
    "gcLiaison": "tedsuo",
    "id": "network",
    "meeting": "Monday at 07:00 PT",
@@ -27956,7 +27976,7 @@
    },
    "tcSponsors": [
     {
-     "level": "tbd",
+     "level": "escalating",
      "user": "reyang"
     }
    ]
@@ -28019,7 +28039,7 @@
    },
    "tcSponsors": [
     {
-     "level": "guiding",
+     "level": "escalating",
      "user": "pellared"
     }
    ]

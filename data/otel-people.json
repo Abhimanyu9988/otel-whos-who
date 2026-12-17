@@ -2730,6 +2730,13 @@
      ]
     },
     {
+     "path": "cmd/codecovgen/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "cmd/golden/",
      "teams": [
       "collector-contrib-approvers"
@@ -2737,6 +2744,13 @@
      "users": [
       "atoulme"
      ]
+    },
+    {
+     "path": "cmd/golden/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "cmd/opampsupervisor/",
@@ -2752,6 +2766,13 @@
      ]
     },
     {
+     "path": "cmd/opampsupervisor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "cmd/otelcontribcol/",
      "teams": [
       "collector-contrib-approvers"
@@ -2759,7 +2780,21 @@
      "users": []
     },
     {
+     "path": "cmd/otelcontribcol/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "cmd/oteltestbedcol/",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
+     "path": "cmd/oteltestbedcol/go.*",
      "teams": [
       "collector-contrib-approvers"
      ],
@@ -2778,6 +2813,13 @@
      ]
     },
     {
+     "path": "cmd/telemetrygen/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "config/configdbauth/",
      "teams": [
       "collector-contrib-approvers"
@@ -2785,6 +2827,13 @@
      "users": [
       "XSAM"
      ]
+    },
+    {
+     "path": "config/configdbauth/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "config/xconfigunit/",
@@ -2796,6 +2845,13 @@
      ]
     },
     {
+     "path": "config/xconfigunit/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "confmap/provider/aesprovider/",
      "teams": [
       "collector-contrib-approvers"
@@ -2803,6 +2859,13 @@
      "users": [
       "kuiperda"
      ]
+    },
+    {
+     "path": "confmap/provider/aesprovider/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "confmap/provider/googlesecretmanagerprovider/",
@@ -2819,6 +2882,13 @@
      ]
     },
     {
+     "path": "confmap/provider/googlesecretmanagerprovider/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "confmap/provider/s3provider/",
      "teams": [
       "collector-contrib-approvers"
@@ -2826,6 +2896,13 @@
      "users": [
       "Aneurysm9"
      ]
+    },
+    {
+     "path": "confmap/provider/s3provider/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "confmap/provider/secretsmanagerprovider/",
@@ -2837,6 +2914,13 @@
      ]
     },
     {
+     "path": "confmap/provider/secretsmanagerprovider/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "connector/countconnector/",
      "teams": [
       "collector-contrib-approvers"
@@ -2844,6 +2928,13 @@
      "users": [
       "akats7"
      ]
+    },
+    {
+     "path": "connector/countconnector/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "connector/datadogconnector/",
@@ -2858,6 +2949,13 @@
      ]
     },
     {
+     "path": "connector/datadogconnector/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "connector/exceptionsconnector/",
      "teams": [
       "collector-contrib-approvers"
@@ -2865,6 +2963,13 @@
      "users": [
       "marctc"
      ]
+    },
+    {
+     "path": "connector/exceptionsconnector/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "connector/failoverconnector/",
@@ -2877,6 +2982,13 @@
      ]
     },
     {
+     "path": "connector/failoverconnector/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "connector/grafanacloudconnector/",
      "teams": [
       "collector-contrib-approvers"
@@ -2885,6 +2997,13 @@
       "rlankfo",
       "jcreixell"
      ]
+    },
+    {
+     "path": "connector/grafanacloudconnector/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "connector/metricsaslogsconnector/",
@@ -2896,6 +3015,13 @@
      ]
     },
     {
+     "path": "connector/metricsaslogsconnector/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "connector/otlpjsonconnector/",
      "teams": [
       "collector-contrib-approvers"
@@ -2905,6 +3031,13 @@
      ]
     },
     {
+     "path": "connector/otlpjsonconnector/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "connector/roundrobinconnector/",
      "teams": [
       "collector-contrib-approvers"
@@ -2912,6 +3045,13 @@
      "users": [
       "bogdandrutu"
      ]
+    },
+    {
+     "path": "connector/roundrobinconnector/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "connector/routingconnector/",
@@ -2927,6 +3067,13 @@
      ]
     },
     {
+     "path": "connector/routingconnector/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "connector/servicegraphconnector/",
      "teams": [
       "collector-contrib-approvers"
@@ -2935,6 +3082,13 @@
       "mapno",
       "JaredTan95"
      ]
+    },
+    {
+     "path": "connector/servicegraphconnector/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "connector/signaltometricsconnector/",
@@ -2947,6 +3101,13 @@
      ]
     },
     {
+     "path": "connector/signaltometricsconnector/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "connector/slowsqlconnector/",
      "teams": [
       "collector-contrib-approvers"
@@ -2955,6 +3116,13 @@
       "JaredTan95",
       "Frapschen"
      ]
+    },
+    {
+     "path": "connector/slowsqlconnector/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "connector/spanmetricsconnector/",
@@ -2968,6 +3136,13 @@
      ]
     },
     {
+     "path": "connector/spanmetricsconnector/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "connector/sumconnector/",
      "teams": [
       "collector-contrib-approvers"
@@ -2977,6 +3152,13 @@
       "shalper2",
       "crobert-1"
      ]
+    },
+    {
+     "path": "connector/sumconnector/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/alertmanagerexporter/",
@@ -2989,6 +3171,13 @@
      ]
     },
     {
+     "path": "exporter/alertmanagerexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/alibabacloudlogserviceexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -2998,6 +3187,13 @@
      ]
     },
     {
+     "path": "exporter/alibabacloudlogserviceexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/awscloudwatchlogsexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3005,6 +3201,13 @@
      "users": [
       "yaten2302"
      ]
+    },
+    {
+     "path": "exporter/awscloudwatchlogsexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/awsemfexporter/",
@@ -3017,6 +3220,13 @@
      ]
     },
     {
+     "path": "exporter/awsemfexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/awskinesisexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3025,6 +3235,13 @@
       "Aneurysm9",
       "MovieStoreGuy"
      ]
+    },
+    {
+     "path": "exporter/awskinesisexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/awss3exporter/",
@@ -3037,6 +3254,13 @@
      ]
     },
     {
+     "path": "exporter/awss3exporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/awsxrayexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3045,6 +3269,13 @@
       "wangzlei",
       "srprash"
      ]
+    },
+    {
+     "path": "exporter/awsxrayexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/azureblobexporter/",
@@ -3057,6 +3288,13 @@
      ]
     },
     {
+     "path": "exporter/azureblobexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/azuredataexplorerexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3067,6 +3305,13 @@
      ]
     },
     {
+     "path": "exporter/azuredataexplorerexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/azuremonitorexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3074,6 +3319,13 @@
      "users": [
       "hgaol"
      ]
+    },
+    {
+     "path": "exporter/azuremonitorexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/bmchelixexporter/",
@@ -3087,6 +3339,13 @@
      ]
     },
     {
+     "path": "exporter/bmchelixexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/cassandraexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3095,6 +3354,13 @@
       "atoulme",
       "emreyalvac"
      ]
+    },
+    {
+     "path": "exporter/cassandraexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/clickhouseexporter/",
@@ -3107,6 +3373,13 @@
      ]
     },
     {
+     "path": "exporter/clickhouseexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/coralogixexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3116,6 +3389,13 @@
       "iblancasa",
       "douglascamata"
      ]
+    },
+    {
+     "path": "exporter/coralogixexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/datadogexporter/",
@@ -3133,6 +3413,13 @@
      ]
     },
     {
+     "path": "exporter/datadogexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/datasetexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3142,6 +3429,13 @@
      ]
     },
     {
+     "path": "exporter/datasetexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/dorisexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3149,6 +3443,13 @@
      "users": [
       "joker-star-l"
      ]
+    },
+    {
+     "path": "exporter/dorisexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/elasticsearchexporter/",
@@ -3164,6 +3465,13 @@
      ]
     },
     {
+     "path": "exporter/elasticsearchexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/faroexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3175,6 +3483,13 @@
      ]
     },
     {
+     "path": "exporter/faroexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/fileexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3182,6 +3497,13 @@
      "users": [
       "paulojmdias"
      ]
+    },
+    {
+     "path": "exporter/fileexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/googlecloudexporter/",
@@ -3198,6 +3520,13 @@
      ]
     },
     {
+     "path": "exporter/googlecloudexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/googlecloudpubsubexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3209,6 +3538,13 @@
      ]
     },
     {
+     "path": "exporter/googlecloudpubsubexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/googlecloudstorageexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3217,6 +3553,13 @@
       "constanca-m",
       "braydonk"
      ]
+    },
+    {
+     "path": "exporter/googlecloudstorageexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/googlemanagedprometheusexporter/",
@@ -3233,6 +3576,13 @@
      ]
     },
     {
+     "path": "exporter/googlemanagedprometheusexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/honeycombmarkerexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3243,6 +3593,13 @@
      ]
     },
     {
+     "path": "exporter/honeycombmarkerexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/influxdbexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3250,6 +3607,13 @@
      "users": [
       "chinmaychahar"
      ]
+    },
+    {
+     "path": "exporter/influxdbexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/kafkaexporter/",
@@ -3263,6 +3627,13 @@
      ]
     },
     {
+     "path": "exporter/kafkaexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/loadbalancingexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3271,6 +3642,13 @@
       "rlankfo",
       "iblancasa"
      ]
+    },
+    {
+     "path": "exporter/loadbalancingexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/natsexporter/",
@@ -3284,6 +3662,13 @@
      ]
     },
     {
+     "path": "exporter/natsexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/opensearchexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3292,6 +3677,13 @@
       "ps48",
       "kylehounslow"
      ]
+    },
+    {
+     "path": "exporter/opensearchexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/otelarrowexporter/",
@@ -3304,6 +3696,13 @@
      ]
     },
     {
+     "path": "exporter/otelarrowexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/prometheusexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3313,6 +3712,13 @@
       "dashpole",
       "ArthurSens"
      ]
+    },
+    {
+     "path": "exporter/prometheusexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/prometheusremotewriteexporter/",
@@ -3327,6 +3733,13 @@
      ]
     },
     {
+     "path": "exporter/prometheusremotewriteexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/pulsarexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3334,6 +3747,13 @@
      "users": [
       "dao-jun"
      ]
+    },
+    {
+     "path": "exporter/pulsarexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/rabbitmqexporter/",
@@ -3345,6 +3765,13 @@
      ]
     },
     {
+     "path": "exporter/rabbitmqexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/sematextexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3352,6 +3779,13 @@
      "users": [
       "AkhigbeEromo"
      ]
+    },
+    {
+     "path": "exporter/sematextexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/sentryexporter/",
@@ -3364,6 +3798,13 @@
      ]
     },
     {
+     "path": "exporter/sentryexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/signalfxexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3371,6 +3812,13 @@
      "users": [
       "crobert-1"
      ]
+    },
+    {
+     "path": "exporter/signalfxexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/splunkhecexporter/",
@@ -3382,6 +3830,13 @@
      ]
     },
     {
+     "path": "exporter/splunkhecexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/stefexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3389,6 +3844,13 @@
      "users": [
       "tigrannajaryan"
      ]
+    },
+    {
+     "path": "exporter/stefexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/sumologicexporter/",
@@ -3402,6 +3864,13 @@
      ]
     },
     {
+     "path": "exporter/sumologicexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/syslogexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3410,6 +3879,13 @@
       "rnishtala-sumo",
       "andrzej-stencel"
      ]
+    },
+    {
+     "path": "exporter/syslogexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/tencentcloudlogserviceexporter/",
@@ -3421,6 +3897,13 @@
      ]
     },
     {
+     "path": "exporter/tencentcloudlogserviceexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "exporter/tinybirdexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -3429,6 +3912,13 @@
       "mx-psi",
       "MoreraAlejandro"
      ]
+    },
+    {
+     "path": "exporter/tinybirdexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "exporter/zipkinexporter/",
@@ -3442,6 +3932,13 @@
      ]
     },
     {
+     "path": "exporter/zipkinexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/ackextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3449,6 +3946,13 @@
      "users": [
       "splunkericl"
      ]
+    },
+    {
+     "path": "extension/ackextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/asapauthextension/",
@@ -3461,6 +3965,13 @@
      ]
     },
     {
+     "path": "extension/asapauthextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/awsproxy/",
      "teams": [
       "collector-contrib-approvers"
@@ -3469,6 +3980,13 @@
       "Aneurysm9",
       "mxiamxia"
      ]
+    },
+    {
+     "path": "extension/awsproxy/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/azureauthextension/",
@@ -3481,6 +3999,13 @@
      ]
     },
     {
+     "path": "extension/azureauthextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/basicauthextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3488,6 +4013,13 @@
      "users": [
       "frzifus"
      ]
+    },
+    {
+     "path": "extension/basicauthextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/bearertokenauthextension/",
@@ -3499,6 +4031,13 @@
      ]
     },
     {
+     "path": "extension/bearertokenauthextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/cgroupruntimeextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3507,6 +4046,13 @@
       "mx-psi",
       "rogercoll"
      ]
+    },
+    {
+     "path": "extension/cgroupruntimeextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/datadogextension/",
@@ -3522,6 +4068,13 @@
      ]
     },
     {
+     "path": "extension/datadogextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/dbauth/",
      "teams": [
       "collector-contrib-approvers"
@@ -3531,6 +4084,13 @@
      ]
     },
     {
+     "path": "extension/dbauth/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/dbauth/awsiamdbauthextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3538,6 +4098,13 @@
      "users": [
       "XSAM"
      ]
+    },
+    {
+     "path": "extension/dbauth/awsiamdbauthextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/encoding/",
@@ -3552,6 +4119,13 @@
      ]
     },
     {
+     "path": "extension/encoding/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/encoding/awscloudwatchmetricstreamsencodingextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3560,6 +4134,13 @@
       "constanca-m",
       "Kavindu-Dodan"
      ]
+    },
+    {
+     "path": "extension/encoding/awscloudwatchmetricstreamsencodingextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/encoding/awslogsencodingextension/",
@@ -3573,6 +4154,13 @@
      ]
     },
     {
+     "path": "extension/encoding/awslogsencodingextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/encoding/azureencodingextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3582,6 +4170,13 @@
      ]
     },
     {
+     "path": "extension/encoding/azureencodingextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/encoding/googlecloudlogentryencodingextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3589,6 +4184,13 @@
      "users": [
       "constanca-m"
      ]
+    },
+    {
+     "path": "extension/encoding/googlecloudlogentryencodingextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/encoding/jaegerencodingextension/",
@@ -3601,6 +4203,13 @@
      ]
     },
     {
+     "path": "extension/encoding/jaegerencodingextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/encoding/jsonlogencodingextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3609,6 +4218,13 @@
       "VihasMakwana",
       "atoulme"
      ]
+    },
+    {
+     "path": "extension/encoding/jsonlogencodingextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/encoding/otlpencodingextension/",
@@ -3621,6 +4237,13 @@
      ]
     },
     {
+     "path": "extension/encoding/otlpencodingextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/encoding/skywalkingencodingextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3628,6 +4251,13 @@
      "users": [
       "JaredTan95"
      ]
+    },
+    {
+     "path": "extension/encoding/skywalkingencodingextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/encoding/textencodingextension/",
@@ -3640,6 +4270,13 @@
      ]
     },
     {
+     "path": "extension/encoding/textencodingextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/encoding/zipkinencodingextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3648,6 +4285,13 @@
       "MovieStoreGuy",
       "dao-jun"
      ]
+    },
+    {
+     "path": "extension/encoding/zipkinencodingextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/filetelemetrypolicyextension/",
@@ -3661,6 +4305,13 @@
      ]
     },
     {
+     "path": "extension/filetelemetrypolicyextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/fleettracker/redisfleettrackerextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3669,6 +4320,13 @@
       "MikeGoldsmith",
       "jmacd"
      ]
+    },
+    {
+     "path": "extension/fleettracker/redisfleettrackerextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/googleclientauthextension/",
@@ -3685,6 +4343,13 @@
      ]
     },
     {
+     "path": "extension/googleclientauthextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/headerssetterextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3692,6 +4357,13 @@
      "users": [
       "VihasMakwana"
      ]
+    },
+    {
+     "path": "extension/headerssetterextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/healthcheckextension/",
@@ -3704,6 +4376,13 @@
      ]
     },
     {
+     "path": "extension/healthcheckextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/healthcheckv2extension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3712,6 +4391,13 @@
       "evan-bradley",
       "mwear"
      ]
+    },
+    {
+     "path": "extension/healthcheckv2extension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/httpforwarderextension/",
@@ -3724,6 +4410,13 @@
      ]
     },
     {
+     "path": "extension/httpforwarderextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/jaegerremotesampling/",
      "teams": [
       "collector-contrib-approvers"
@@ -3732,6 +4425,13 @@
       "yurishkuro",
       "frzifus"
      ]
+    },
+    {
+     "path": "extension/jaegerremotesampling/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/k8sleaderelector/",
@@ -3744,6 +4444,13 @@
      ]
     },
     {
+     "path": "extension/k8sleaderelector/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/mcp/",
      "teams": [
       "collector-contrib-approvers"
@@ -3754,6 +4461,13 @@
      ]
     },
     {
+     "path": "extension/mcp/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/oauth2clientauthextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3761,6 +4475,13 @@
      "users": [
       "pavankrish123"
      ]
+    },
+    {
+     "path": "extension/oauth2clientauthextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/observer/",
@@ -3773,6 +4494,13 @@
      ]
     },
     {
+     "path": "extension/observer/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/observer/cfgardenobserver/",
      "teams": [
       "collector-contrib-approvers"
@@ -3781,6 +4509,13 @@
       "crobert-1",
       "jriguera"
      ]
+    },
+    {
+     "path": "extension/observer/cfgardenobserver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/observer/dockerobserver/",
@@ -3792,6 +4527,13 @@
      ]
     },
     {
+     "path": "extension/observer/dockerobserver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/observer/ecsobserver/",
      "teams": [
       "collector-contrib-approvers"
@@ -3801,6 +4543,13 @@
      ]
     },
     {
+     "path": "extension/observer/ecsobserver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/observer/hostobserver/",
      "teams": [
       "collector-contrib-approvers"
@@ -3808,6 +4557,13 @@
      "users": [
       "MovieStoreGuy"
      ]
+    },
+    {
+     "path": "extension/observer/hostobserver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/observer/k8sobserver/",
@@ -3820,6 +4576,13 @@
      ]
     },
     {
+     "path": "extension/observer/k8sobserver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/oidcauthextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3827,6 +4590,13 @@
      "users": [
       "asweet-confluent"
      ]
+    },
+    {
+     "path": "extension/oidcauthextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/opampcustommessages/",
@@ -3838,6 +4608,13 @@
       "douglascamata",
       "dpaasman00"
      ]
+    },
+    {
+     "path": "extension/opampcustommessages/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/opampextension/",
@@ -3853,6 +4630,13 @@
      ]
     },
     {
+     "path": "extension/opampextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/pprofextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3862,6 +4646,13 @@
      ]
     },
     {
+     "path": "extension/pprofextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/remotetapextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3869,6 +4660,13 @@
      "users": [
       "atoulme"
      ]
+    },
+    {
+     "path": "extension/remotetapextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/sdnotifyextension/",
@@ -3881,6 +4679,13 @@
      ]
     },
     {
+     "path": "extension/sdnotifyextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/sigv4authextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3888,6 +4693,13 @@
      "users": [
       "Aneurysm9"
      ]
+    },
+    {
+     "path": "extension/sigv4authextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/solarwindsapmsettingsextension/",
@@ -3898,6 +4710,13 @@
       "jerrytfleung",
       "cheempz"
      ]
+    },
+    {
+     "path": "extension/solarwindsapmsettingsextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/storage/",
@@ -3911,6 +4730,13 @@
      ]
     },
     {
+     "path": "extension/storage/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/storage/dbstorage/",
      "teams": [
       "collector-contrib-approvers"
@@ -3918,6 +4744,13 @@
      "users": [
       "atoulme"
      ]
+    },
+    {
+     "path": "extension/storage/dbstorage/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/storage/filestorage/",
@@ -3930,6 +4763,13 @@
      ]
     },
     {
+     "path": "extension/storage/filestorage/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/storage/redisstorageextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3937,6 +4777,13 @@
      "users": [
       "atoulme"
      ]
+    },
+    {
+     "path": "extension/storage/redisstorageextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "extension/sumologicextension/",
@@ -3950,6 +4797,13 @@
      ]
     },
     {
+     "path": "extension/sumologicextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "extension/tailstorage/pebbletailstorageextension/",
      "teams": [
       "collector-contrib-approvers"
@@ -3961,6 +4815,13 @@
      ]
     },
     {
+     "path": "extension/tailstorage/pebbletailstorageextension/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "internal/aws/",
      "teams": [
       "collector-contrib-approvers"
@@ -3969,6 +4830,13 @@
       "Aneurysm9",
       "mxiamxia"
      ]
+    },
+    {
+     "path": "internal/aws/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "internal/canonicaljson/",
@@ -3982,6 +4850,13 @@
      ]
     },
     {
+     "path": "internal/canonicaljson/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "internal/collectd/",
      "teams": [
       "collector-contrib-approvers"
@@ -3989,6 +4864,13 @@
      "users": [
       "atoulme"
      ]
+    },
+    {
+     "path": "internal/collectd/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "internal/common/",
@@ -3999,10 +4881,24 @@
      "users": []
     },
     {
+     "path": "internal/common/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "internal/coreinternal/",
      "teams": [
       "collector-contrib-approvers",
       "collector-approvers"
+     ],
+     "users": []
+    },
+    {
+     "path": "internal/coreinternal/go.*",
+     "teams": [
+      "collector-contrib-approvers"
      ],
      "users": []
     },
@@ -4022,6 +4918,13 @@
      ]
     },
     {
+     "path": "internal/datadog/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "internal/datadog/e2e/",
      "teams": [
       "collector-contrib-approvers"
@@ -4037,6 +4940,13 @@
      ]
     },
     {
+     "path": "internal/datadog/e2e/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "internal/docker/",
      "teams": [
       "collector-contrib-approvers"
@@ -4045,6 +4955,13 @@
       "jamesmoessis",
       "MovieStoreGuy"
      ]
+    },
+    {
+     "path": "internal/docker/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "internal/exp/metrics/",
@@ -4056,10 +4973,24 @@
      ]
     },
     {
+     "path": "internal/exp/metrics/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "internal/filter/",
      "teams": [
       "collector-contrib-approvers",
       "collector-approvers"
+     ],
+     "users": []
+    },
+    {
+     "path": "internal/filter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
      ],
      "users": []
     },
@@ -4074,6 +5005,13 @@
      ]
     },
     {
+     "path": "internal/grpcutil/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "internal/healthcheck/",
      "teams": [
       "collector-contrib-approvers"
@@ -4083,6 +5021,13 @@
      ]
     },
     {
+     "path": "internal/healthcheck/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "internal/k8sconfig/",
      "teams": [
       "collector-contrib-approvers"
@@ -4090,6 +5035,13 @@
      "users": [
       "jinja2"
      ]
+    },
+    {
+     "path": "internal/k8sconfig/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "internal/k8sinventory/",
@@ -4104,6 +5056,13 @@
      ]
     },
     {
+     "path": "internal/k8sinventory/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "internal/k8sleaderelectortest/",
      "teams": [
       "collector-contrib-approvers"
@@ -4112,6 +5071,13 @@
       "rakesh-garimella",
       "jinja2"
      ]
+    },
+    {
+     "path": "internal/k8sleaderelectortest/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "internal/kafka/",
@@ -4125,6 +5091,13 @@
      ]
     },
     {
+     "path": "internal/kafka/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "internal/kubelet/",
      "teams": [
       "collector-contrib-approvers"
@@ -4133,6 +5106,13 @@
       "dloucasfx",
       "jinja2"
      ]
+    },
+    {
+     "path": "internal/kubelet/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "internal/metadataproviders/",
@@ -4146,6 +5126,13 @@
      ]
     },
     {
+     "path": "internal/metadataproviders/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "internal/natsclient/",
      "teams": [
       "collector-contrib-approvers"
@@ -4155,6 +5142,13 @@
       "kalebpace",
       "ChrsMark"
      ]
+    },
+    {
+     "path": "internal/natsclient/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "internal/otelarrow/",
@@ -4167,7 +5161,21 @@
      ]
     },
     {
+     "path": "internal/otelarrow/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "internal/pdatautil/",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
+     "path": "internal/pdatautil/go.*",
      "teams": [
       "collector-contrib-approvers"
      ],
@@ -4183,10 +5191,24 @@
      ]
     },
     {
+     "path": "internal/rabbitmq/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "internal/sharedcomponent/",
      "teams": [
       "collector-contrib-approvers",
       "collector-approvers"
+     ],
+     "users": []
+    },
+    {
+     "path": "internal/sharedcomponent/go.*",
+     "teams": [
+      "collector-contrib-approvers"
      ],
      "users": []
     },
@@ -4201,6 +5223,13 @@
      ]
     },
     {
+     "path": "internal/splunk/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "internal/sqlquery/",
      "teams": [
       "collector-contrib-approvers"
@@ -4210,7 +5239,21 @@
      ]
     },
     {
+     "path": "internal/sqlquery/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "internal/tools/",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
+     "path": "internal/tools/go.*",
      "teams": [
       "collector-contrib-approvers"
      ],
@@ -4226,7 +5269,21 @@
      ]
     },
     {
+     "path": "pkg/batchperresourceattr/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/batchpersignal/",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
+     "path": "pkg/batchpersignal/go.*",
      "teams": [
       "collector-contrib-approvers"
      ],
@@ -4240,6 +5297,13 @@
      "users": [
       "odubajDT"
      ]
+    },
+    {
+     "path": "pkg/core/xidutils/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "pkg/datadog/",
@@ -4257,6 +5321,13 @@
      ]
     },
     {
+     "path": "pkg/datadog/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/experimentalmetricmetadata/",
      "teams": [
       "collector-contrib-approvers"
@@ -4264,6 +5335,13 @@
      "users": [
       "jinja2"
      ]
+    },
+    {
+     "path": "pkg/experimentalmetricmetadata/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "pkg/expohisto/",
@@ -4276,6 +5354,13 @@
      ]
     },
     {
+     "path": "pkg/expohisto/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/golden/",
      "teams": [
       "collector-contrib-approvers"
@@ -4283,6 +5368,13 @@
      "users": [
       "atoulme"
      ]
+    },
+    {
+     "path": "pkg/golden/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "pkg/kafka/configkafka/",
@@ -4296,6 +5388,13 @@
      ]
     },
     {
+     "path": "pkg/kafka/configkafka/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/kafka/topic/",
      "teams": [
       "collector-contrib-approvers"
@@ -4304,6 +5403,13 @@
       "pavolloffay",
       "MovieStoreGuy"
      ]
+    },
+    {
+     "path": "pkg/kafka/topic/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "pkg/ottl/",
@@ -4317,6 +5423,13 @@
      ]
     },
     {
+     "path": "pkg/ottl/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/ottl/contexts/xprofile/",
      "teams": [
       "collector-contrib-approvers"
@@ -4326,6 +5439,13 @@
       "evan-bradley",
       "edmocosta"
      ]
+    },
+    {
+     "path": "pkg/ottl/contexts/xprofile/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "pkg/ottl/contexts/xspanlink/",
@@ -4339,6 +5459,13 @@
      ]
     },
     {
+     "path": "pkg/ottl/contexts/xspanlink/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/ottl/xottl/",
      "teams": [
       "collector-contrib-approvers"
@@ -4348,6 +5475,13 @@
       "evan-bradley",
       "edmocosta"
      ]
+    },
+    {
+     "path": "pkg/ottl/xottl/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "pkg/pdatatest/",
@@ -4361,6 +5495,13 @@
      ]
     },
     {
+     "path": "pkg/pdatatest/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/resourcetotelemetry/",
      "teams": [
       "collector-contrib-approvers"
@@ -4368,6 +5509,13 @@
      "users": [
       "mx-psi"
      ]
+    },
+    {
+     "path": "pkg/resourcetotelemetry/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "pkg/sampling/",
@@ -4380,6 +5528,13 @@
      ]
     },
     {
+     "path": "pkg/sampling/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/semconvtest/",
      "teams": [
       "collector-contrib-approvers"
@@ -4390,6 +5545,13 @@
      ]
     },
     {
+     "path": "pkg/semconvtest/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/stanza/",
      "teams": [
       "collector-contrib-approvers"
@@ -4398,6 +5560,13 @@
       "andrzej-stencel",
       "atoulme"
      ]
+    },
+    {
+     "path": "pkg/stanza/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "pkg/stanza/fileconsumer/",
@@ -4412,6 +5581,13 @@
      ]
     },
     {
+     "path": "pkg/stanza/fileconsumer/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/stanza/operator/input/journald/",
      "teams": [
       "collector-contrib-approvers"
@@ -4420,6 +5596,13 @@
       "belimawr",
       "namco1992"
      ]
+    },
+    {
+     "path": "pkg/stanza/operator/input/journald/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "pkg/stanza/operator/input/tcp/",
@@ -4431,6 +5614,13 @@
      ]
     },
     {
+     "path": "pkg/stanza/operator/input/tcp/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/status/",
      "teams": [
       "collector-contrib-approvers"
@@ -4438,6 +5628,13 @@
      "users": [
       "evan-bradley"
      ]
+    },
+    {
+     "path": "pkg/status/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "pkg/translator/azure/",
@@ -4449,6 +5646,13 @@
       "atoulme",
       "cparkins"
      ]
+    },
+    {
+     "path": "pkg/translator/azure/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "pkg/translator/azurelogs/",
@@ -4463,6 +5667,13 @@
      ]
     },
     {
+     "path": "pkg/translator/azurelogs/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/translator/faro/",
      "teams": [
       "collector-contrib-approvers"
@@ -4471,6 +5682,13 @@
       "mar4uk",
       "rlankfo"
      ]
+    },
+    {
+     "path": "pkg/translator/faro/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "pkg/translator/jaeger/",
@@ -4483,6 +5701,13 @@
      ]
     },
     {
+     "path": "pkg/translator/jaeger/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/translator/loki/",
      "teams": [
       "collector-contrib-approvers"
@@ -4492,6 +5717,13 @@
      ]
     },
     {
+     "path": "pkg/translator/loki/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/translator/pprof/",
      "teams": [
       "collector-contrib-approvers"
@@ -4499,6 +5731,13 @@
      "users": [
       "florianl"
      ]
+    },
+    {
+     "path": "pkg/translator/pprof/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "pkg/translator/prometheus/",
@@ -4512,6 +5751,13 @@
      ]
     },
     {
+     "path": "pkg/translator/prometheus/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/translator/prometheusremotewrite/",
      "teams": [
       "collector-contrib-approvers"
@@ -4520,6 +5766,13 @@
       "Aneurysm9",
       "dashpole"
      ]
+    },
+    {
+     "path": "pkg/translator/prometheusremotewrite/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "pkg/translator/signalfx/",
@@ -4532,6 +5785,13 @@
      ]
     },
     {
+     "path": "pkg/translator/signalfx/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/translator/skywalking/",
      "teams": [
       "collector-contrib-approvers"
@@ -4539,6 +5799,13 @@
      "users": [
       "JaredTan95"
      ]
+    },
+    {
+     "path": "pkg/translator/skywalking/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "pkg/translator/splunk/",
@@ -4549,6 +5816,13 @@
       "atoulme",
       "crobert-1"
      ]
+    },
+    {
+     "path": "pkg/translator/splunk/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "pkg/translator/zipkin/",
@@ -4562,6 +5836,13 @@
      ]
     },
     {
+     "path": "pkg/translator/zipkin/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/winperfcounters/",
      "teams": [
       "collector-contrib-approvers"
@@ -4570,6 +5851,13 @@
       "dashpole",
       "pjanotti"
      ]
+    },
+    {
+     "path": "pkg/winperfcounters/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "pkg/xcompression/",
@@ -4581,6 +5869,13 @@
      ]
     },
     {
+     "path": "pkg/xcompression/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/xk8stest/",
      "teams": [
       "collector-contrib-approvers"
@@ -4590,6 +5885,13 @@
      ]
     },
     {
+     "path": "pkg/xk8stest/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "pkg/xstreamencoding/",
      "teams": [
       "collector-contrib-approvers"
@@ -4597,6 +5899,13 @@
      "users": [
       "Kavindu-Dodan"
      ]
+    },
+    {
+     "path": "pkg/xstreamencoding/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/adaptivetailsamplingprocessor/",
@@ -4611,6 +5920,13 @@
      ]
     },
     {
+     "path": "processor/adaptivetailsamplingprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/attributesprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -4618,6 +5934,13 @@
      "users": [
       "boostchicken"
      ]
+    },
+    {
+     "path": "processor/attributesprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/awsecsattributesprocessor/",
@@ -4628,6 +5951,13 @@
       "povilasv",
       "iblancasa"
      ]
+    },
+    {
+     "path": "processor/awsecsattributesprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/cardinalityguardianprocessor/",
@@ -4641,6 +5971,13 @@
      ]
     },
     {
+     "path": "processor/cardinalityguardianprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/coralogixprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -4652,6 +5989,13 @@
      ]
     },
     {
+     "path": "processor/coralogixprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/cumulativetodeltaprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -4659,6 +6003,13 @@
      "users": [
       "TylerHelmuth"
      ]
+    },
+    {
+     "path": "processor/cumulativetodeltaprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/deltatocumulativeprocessor/",
@@ -4670,6 +6021,13 @@
      ]
     },
     {
+     "path": "processor/deltatocumulativeprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/deltatorateprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -4677,6 +6035,13 @@
      "users": [
       "Aneurysm9"
      ]
+    },
+    {
+     "path": "processor/deltatorateprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/drainprocessor/",
@@ -4688,6 +6053,13 @@
       "atoulme",
       "martinjt"
      ]
+    },
+    {
+     "path": "processor/drainprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/filterprocessor/",
@@ -4702,6 +6074,13 @@
      ]
     },
     {
+     "path": "processor/filterprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/filterprocessor/xfilterprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -4714,6 +6093,13 @@
      ]
     },
     {
+     "path": "processor/filterprocessor/xfilterprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/genainormalizerprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -4724,14 +6110,27 @@
      ]
     },
     {
+     "path": "processor/genainormalizerprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/geoipprocessor/",
      "teams": [
       "collector-contrib-approvers"
      ],
      "users": [
-      "andrzej-stencel",
-      "rogercoll"
+      "andrzej-stencel"
      ]
+    },
+    {
+     "path": "processor/geoipprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/groupbyattrsprocessor/",
@@ -4743,6 +6142,13 @@
      ]
     },
     {
+     "path": "processor/groupbyattrsprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/groupbytraceprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -4750,6 +6156,13 @@
      "users": [
       "iblancasa"
      ]
+    },
+    {
+     "path": "processor/groupbytraceprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/intervalprocessor/",
@@ -4761,6 +6174,13 @@
      ]
     },
     {
+     "path": "processor/intervalprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/isolationforestprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -4769,6 +6189,13 @@
       "atoulme",
       "aarvee11"
      ]
+    },
+    {
+     "path": "processor/isolationforestprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/k8sattributesprocessor/",
@@ -4783,6 +6210,13 @@
      ]
     },
     {
+     "path": "processor/k8sattributesprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/logdedupprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -4792,6 +6226,13 @@
      ]
     },
     {
+     "path": "processor/logdedupprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/logstransformprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -4799,6 +6240,13 @@
      "users": [
       "dehaansa"
      ]
+    },
+    {
+     "path": "processor/logstransformprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/lookupprocessor/",
@@ -4812,6 +6260,13 @@
      ]
     },
     {
+     "path": "processor/lookupprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/metricsgenerationprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -4820,6 +6275,13 @@
       "Aneurysm9",
       "crobert-1"
      ]
+    },
+    {
+     "path": "processor/metricsgenerationprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/metricstarttimeprocessor/",
@@ -4832,6 +6294,13 @@
      ]
     },
     {
+     "path": "processor/metricstarttimeprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/metricstransformprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -4839,6 +6308,13 @@
      "users": [
       "himanshu130700"
      ]
+    },
+    {
+     "path": "processor/metricstransformprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/partitioningprocessor/",
@@ -4851,6 +6327,13 @@
      ]
     },
     {
+     "path": "processor/partitioningprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/probabilisticsamplerprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -4858,6 +6341,13 @@
      "users": [
       "jmacd"
      ]
+    },
+    {
+     "path": "processor/probabilisticsamplerprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/redactionprocessor/",
@@ -4871,6 +6361,13 @@
      ]
     },
     {
+     "path": "processor/redactionprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/remotetapprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -4879,6 +6376,13 @@
       "atoulme",
       "jaronoff97"
      ]
+    },
+    {
+     "path": "processor/remotetapprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/resourcedetectionprocessor/",
@@ -4892,6 +6396,13 @@
      ]
     },
     {
+     "path": "processor/resourcedetectionprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/resourcedetectionprocessor/internal/akamai/",
      "teams": [
       "collector-contrib-approvers"
@@ -4903,6 +6414,13 @@
      ]
     },
     {
+     "path": "processor/resourcedetectionprocessor/internal/akamai/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/resourcedetectionprocessor/internal/alibaba/ecs/",
      "teams": [
       "collector-contrib-approvers"
@@ -4911,6 +6429,13 @@
       "dashpole",
       "paulojmdias"
      ]
+    },
+    {
+     "path": "processor/resourcedetectionprocessor/internal/alibaba/ecs/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/resourcedetectionprocessor/internal/azure/",
@@ -4924,6 +6449,13 @@
      ]
     },
     {
+     "path": "processor/resourcedetectionprocessor/internal/azure/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/resourcedetectionprocessor/internal/digitalocean/",
      "teams": [
       "collector-contrib-approvers"
@@ -4934,6 +6466,13 @@
      ]
     },
     {
+     "path": "processor/resourcedetectionprocessor/internal/digitalocean/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/resourcedetectionprocessor/internal/dynatrace/",
      "teams": [
       "collector-contrib-approvers"
@@ -4942,6 +6481,13 @@
       "bacherfl",
       "evan-bradley"
      ]
+    },
+    {
+     "path": "processor/resourcedetectionprocessor/internal/dynatrace/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/resourcedetectionprocessor/internal/hetzner/",
@@ -4955,6 +6501,13 @@
      ]
     },
     {
+     "path": "processor/resourcedetectionprocessor/internal/hetzner/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/resourcedetectionprocessor/internal/ibmcloud/classic/",
      "teams": [
       "collector-contrib-approvers"
@@ -4963,6 +6516,13 @@
       "dashpole",
       "paulojmdias"
      ]
+    },
+    {
+     "path": "processor/resourcedetectionprocessor/internal/ibmcloud/classic/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/resourcedetectionprocessor/internal/ibmcloud/vpc/",
@@ -4975,6 +6535,13 @@
      ]
     },
     {
+     "path": "processor/resourcedetectionprocessor/internal/ibmcloud/vpc/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/resourcedetectionprocessor/internal/openstack/nova/",
      "teams": [
       "collector-contrib-approvers"
@@ -4985,6 +6552,13 @@
      ]
     },
     {
+     "path": "processor/resourcedetectionprocessor/internal/openstack/nova/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/resourcedetectionprocessor/internal/oraclecloud/",
      "teams": [
       "collector-contrib-approvers"
@@ -4993,6 +6567,13 @@
       "dashpole",
       "geekdave"
      ]
+    },
+    {
+     "path": "processor/resourcedetectionprocessor/internal/oraclecloud/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/resourcedetectionprocessor/internal/scaleway/",
@@ -5006,6 +6587,13 @@
      ]
     },
     {
+     "path": "processor/resourcedetectionprocessor/internal/scaleway/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/resourcedetectionprocessor/internal/tencent/cvm/",
      "teams": [
       "collector-contrib-approvers"
@@ -5016,6 +6604,13 @@
      ]
     },
     {
+     "path": "processor/resourcedetectionprocessor/internal/tencent/cvm/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/resourcedetectionprocessor/internal/upcloud/",
      "teams": [
       "collector-contrib-approvers"
@@ -5024,6 +6619,13 @@
       "dashpole",
       "paulojmdias"
      ]
+    },
+    {
+     "path": "processor/resourcedetectionprocessor/internal/upcloud/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/resourcedetectionprocessor/internal/vultr/",
@@ -5037,6 +6639,13 @@
      ]
     },
     {
+     "path": "processor/resourcedetectionprocessor/internal/vultr/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/resourceprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -5045,6 +6654,13 @@
       "jinja2",
       "jkoronaAtCisco"
      ]
+    },
+    {
+     "path": "processor/resourceprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/rollingspanlatencyprocessor/",
@@ -5056,6 +6672,13 @@
       "rnterbush",
       "pavankrish123"
      ]
+    },
+    {
+     "path": "processor/rollingspanlatencyprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/schemaprocessor/",
@@ -5070,6 +6693,13 @@
      ]
     },
     {
+     "path": "processor/schemaprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/signingprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -5081,6 +6711,13 @@
      ]
     },
     {
+     "path": "processor/signingprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/spanprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -5088,6 +6725,13 @@
      "users": [
       "boostchicken"
      ]
+    },
+    {
+     "path": "processor/spanprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/spanpruningprocessor/",
@@ -5100,6 +6744,13 @@
      ]
     },
     {
+     "path": "processor/spanpruningprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/sumologicprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -5109,6 +6760,13 @@
       "pankaj101A",
       "jagan2221"
      ]
+    },
+    {
+     "path": "processor/sumologicprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/tailsamplingprocessor/",
@@ -5123,6 +6781,13 @@
      ]
     },
     {
+     "path": "processor/tailsamplingprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/telemetrypolicyprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -5132,6 +6797,13 @@
       "jaronoff97",
       "mx-psi"
      ]
+    },
+    {
+     "path": "processor/telemetrypolicyprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/transformprocessor/",
@@ -5146,6 +6818,13 @@
      ]
     },
     {
+     "path": "processor/transformprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/transformprocessor/internal/logparsingfuncs/",
      "teams": [
       "collector-contrib-approvers"
@@ -5154,6 +6833,13 @@
       "Caleb-Hurshman",
       "Dylan-M"
      ]
+    },
+    {
+     "path": "processor/transformprocessor/internal/logparsingfuncs/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/transformprocessor/xtransformprocessor/",
@@ -5168,6 +6854,13 @@
      ]
     },
     {
+     "path": "processor/transformprocessor/xtransformprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "processor/unrollprocessor/",
      "teams": [
       "collector-contrib-approvers"
@@ -5176,6 +6869,13 @@
       "schmikei",
       "rnishtala-sumo"
      ]
+    },
+    {
+     "path": "processor/unrollprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "processor/verifyprocessor/",
@@ -5189,6 +6889,13 @@
      ]
     },
     {
+     "path": "processor/verifyprocessor/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/activedirectorydsreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5196,6 +6903,13 @@
      "users": [
       "pjanotti"
      ]
+    },
+    {
+     "path": "receiver/activedirectorydsreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/activedirectoryinvreceiver/",
@@ -5209,6 +6923,13 @@
      ]
     },
     {
+     "path": "receiver/activedirectoryinvreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/aerospikereceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5216,6 +6937,13 @@
      "users": [
       "antonblock"
      ]
+    },
+    {
+     "path": "receiver/aerospikereceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/apachereceiver/",
@@ -5228,6 +6956,13 @@
      ]
     },
     {
+     "path": "receiver/apachereceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/apachesparkreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5236,6 +6971,13 @@
       "Caleb-Hurshman",
       "mrsillydog"
      ]
+    },
+    {
+     "path": "receiver/apachesparkreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/awscloudwatchreceiver/",
@@ -5248,6 +6990,13 @@
      ]
     },
     {
+     "path": "receiver/awscloudwatchreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/awscontainerinsightreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5256,6 +7005,13 @@
       "Aneurysm9",
       "pxaws"
      ]
+    },
+    {
+     "path": "receiver/awscontainerinsightreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/awsecscontainermetricsreceiver/",
@@ -5267,6 +7023,13 @@
      ]
     },
     {
+     "path": "receiver/awsecscontainermetricsreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/awsfirehosereceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5274,6 +7037,13 @@
      "users": [
       "Aneurysm9"
      ]
+    },
+    {
+     "path": "receiver/awsfirehosereceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/awslambdareceiver/",
@@ -5287,6 +7057,13 @@
      ]
     },
     {
+     "path": "receiver/awslambdareceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/awss3receiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5295,6 +7072,13 @@
       "atoulme",
       "adcharre"
      ]
+    },
+    {
+     "path": "receiver/awss3receiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/awsxrayreceiver/",
@@ -5307,6 +7091,13 @@
      ]
     },
     {
+     "path": "receiver/awsxrayreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/azureblobreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5315,6 +7106,13 @@
       "mx-psi",
       "dyl10s"
      ]
+    },
+    {
+     "path": "receiver/azureblobreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/azureeventhubreceiver/",
@@ -5328,6 +7126,13 @@
      ]
     },
     {
+     "path": "receiver/azureeventhubreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/azurefunctionsreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5337,6 +7142,13 @@
       "MichaelKatsoulis",
       "constanca-m"
      ]
+    },
+    {
+     "path": "receiver/azurefunctionsreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/azuremonitorreceiver/",
@@ -5349,6 +7161,13 @@
      ]
     },
     {
+     "path": "receiver/azuremonitorreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/carbonreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5356,6 +7175,13 @@
      "users": [
       "atoulme"
      ]
+    },
+    {
+     "path": "receiver/carbonreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/chronyreceiver/",
@@ -5368,6 +7194,13 @@
      ]
     },
     {
+     "path": "receiver/chronyreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/ciscoosreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5375,6 +7208,13 @@
      "users": [
       "etserend"
      ]
+    },
+    {
+     "path": "receiver/ciscoosreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/ciscoosreceiver/internal/scraper/interfacesscraper/",
@@ -5386,6 +7226,13 @@
      ]
     },
     {
+     "path": "receiver/ciscoosreceiver/internal/scraper/interfacesscraper/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/ciscoosreceiver/internal/scraper/systemscraper/",
      "teams": [
       "collector-contrib-approvers"
@@ -5393,6 +7240,13 @@
      "users": [
       "etserend"
      ]
+    },
+    {
+     "path": "receiver/ciscoosreceiver/internal/scraper/systemscraper/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/cloudflarereceiver/",
@@ -5405,6 +7259,13 @@
      ]
     },
     {
+     "path": "receiver/cloudflarereceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/cloudfoundryreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5412,6 +7273,13 @@
      "users": [
       "crobert-1"
      ]
+    },
+    {
+     "path": "receiver/cloudfoundryreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/collectdreceiver/",
@@ -5423,6 +7291,13 @@
      ]
     },
     {
+     "path": "receiver/collectdreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/couchdbreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5430,6 +7305,13 @@
      "users": [
       "antonblock"
      ]
+    },
+    {
+     "path": "receiver/couchdbreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/datadogreceiver/",
@@ -5442,6 +7324,13 @@
      ]
     },
     {
+     "path": "receiver/datadogreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/dnscheckreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5449,6 +7338,13 @@
      "users": [
       "dloucasfx"
      ]
+    },
+    {
+     "path": "receiver/dnscheckreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/dockerstatsreceiver/",
@@ -5460,15 +7356,28 @@
      ]
     },
     {
+     "path": "receiver/dockerstatsreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/elasticsearchreceiver/",
      "teams": [
       "collector-contrib-approvers"
      ],
      "users": [
       "jsirianni",
-      "VihasMakwana",
-      "rogercoll"
+      "VihasMakwana"
      ]
+    },
+    {
+     "path": "receiver/elasticsearchreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/envoyalsreceiver/",
@@ -5481,6 +7390,13 @@
      ]
     },
     {
+     "path": "receiver/envoyalsreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/expvarreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5489,6 +7405,13 @@
       "jamesmoessis",
       "MovieStoreGuy"
      ]
+    },
+    {
+     "path": "receiver/expvarreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/faroreceiver/",
@@ -5500,6 +7423,13 @@
       "rlankfo",
       "mar4uk"
      ]
+    },
+    {
+     "path": "receiver/faroreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/filelogreceiver/",
@@ -5514,6 +7444,13 @@
      ]
     },
     {
+     "path": "receiver/filelogreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/filestatsreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5524,6 +7461,13 @@
      ]
     },
     {
+     "path": "receiver/filestatsreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/flinkmetricsreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5531,6 +7475,13 @@
      "users": [
       "Abhimanyu9988"
      ]
+    },
+    {
+     "path": "receiver/flinkmetricsreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/fluentforwardreceiver/",
@@ -5543,6 +7494,13 @@
      ]
     },
     {
+     "path": "receiver/fluentforwardreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/githubreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5551,6 +7509,13 @@
       "adrielp",
       "crobert-1"
      ]
+    },
+    {
+     "path": "receiver/githubreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/gitlabreceiver/",
@@ -5563,6 +7528,13 @@
      ]
     },
     {
+     "path": "receiver/gitlabreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/gnmireceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5570,6 +7542,13 @@
      "users": [
       "atoulme"
      ]
+    },
+    {
+     "path": "receiver/gnmireceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/googlecloudmonitoringreceiver/",
@@ -5581,6 +7560,13 @@
      ]
     },
     {
+     "path": "receiver/googlecloudmonitoringreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/googlecloudpubsubpushreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5588,6 +7574,13 @@
      "users": [
       "constanca-m"
      ]
+    },
+    {
+     "path": "receiver/googlecloudpubsubpushreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/googlecloudpubsubreceiver/",
@@ -5601,6 +7594,13 @@
      ]
     },
     {
+     "path": "receiver/googlecloudpubsubreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/googlecloudspannerreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5611,6 +7611,13 @@
      ]
     },
     {
+     "path": "receiver/googlecloudspannerreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/haproxyreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5619,6 +7626,13 @@
       "atoulme",
       "MovieStoreGuy"
      ]
+    },
+    {
+     "path": "receiver/haproxyreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/hostmetricsreceiver/",
@@ -5632,6 +7646,13 @@
      ]
     },
     {
+     "path": "receiver/hostmetricsreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/hostmetricsreceiver/internal/scraper/cpuscraper/",
      "teams": [
       "collector-contrib-approvers"
@@ -5641,6 +7662,13 @@
       "rogercoll",
       "pjanotti"
      ]
+    },
+    {
+     "path": "receiver/hostmetricsreceiver/internal/scraper/cpuscraper/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/hostmetricsreceiver/internal/scraper/diskscraper/",
@@ -5654,6 +7682,13 @@
      ]
     },
     {
+     "path": "receiver/hostmetricsreceiver/internal/scraper/diskscraper/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/hostmetricsreceiver/internal/scraper/filesystemscraper/",
      "teams": [
       "collector-contrib-approvers"
@@ -5663,6 +7698,13 @@
       "rogercoll",
       "pjanotti"
      ]
+    },
+    {
+     "path": "receiver/hostmetricsreceiver/internal/scraper/filesystemscraper/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/hostmetricsreceiver/internal/scraper/hardwarescraper/",
@@ -5676,6 +7718,13 @@
      ]
     },
     {
+     "path": "receiver/hostmetricsreceiver/internal/scraper/hardwarescraper/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/hostmetricsreceiver/internal/scraper/loadscraper/",
      "teams": [
       "collector-contrib-approvers"
@@ -5685,6 +7734,13 @@
       "rogercoll",
       "pjanotti"
      ]
+    },
+    {
+     "path": "receiver/hostmetricsreceiver/internal/scraper/loadscraper/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/hostmetricsreceiver/internal/scraper/memoryscraper/",
@@ -5698,6 +7754,13 @@
      ]
     },
     {
+     "path": "receiver/hostmetricsreceiver/internal/scraper/memoryscraper/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/hostmetricsreceiver/internal/scraper/networkscraper/",
      "teams": [
       "collector-contrib-approvers"
@@ -5707,6 +7770,13 @@
       "rogercoll",
       "pjanotti"
      ]
+    },
+    {
+     "path": "receiver/hostmetricsreceiver/internal/scraper/networkscraper/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/hostmetricsreceiver/internal/scraper/nfsscraper/",
@@ -5720,6 +7790,13 @@
      ]
     },
     {
+     "path": "receiver/hostmetricsreceiver/internal/scraper/nfsscraper/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/hostmetricsreceiver/internal/scraper/pagingscraper/",
      "teams": [
       "collector-contrib-approvers"
@@ -5729,6 +7806,13 @@
       "rogercoll",
       "pjanotti"
      ]
+    },
+    {
+     "path": "receiver/hostmetricsreceiver/internal/scraper/pagingscraper/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/hostmetricsreceiver/internal/scraper/processesscraper/",
@@ -5742,6 +7826,13 @@
      ]
     },
     {
+     "path": "receiver/hostmetricsreceiver/internal/scraper/processesscraper/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/hostmetricsreceiver/internal/scraper/processscraper/",
      "teams": [
       "collector-contrib-approvers"
@@ -5751,6 +7842,13 @@
       "rogercoll",
       "pjanotti"
      ]
+    },
+    {
+     "path": "receiver/hostmetricsreceiver/internal/scraper/processscraper/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/hostmetricsreceiver/internal/scraper/systemscraper/",
@@ -5764,6 +7862,13 @@
      ]
     },
     {
+     "path": "receiver/hostmetricsreceiver/internal/scraper/systemscraper/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/httpcheckreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5773,6 +7878,13 @@
      ]
     },
     {
+     "path": "receiver/httpcheckreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/huaweicloudcesreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5780,6 +7892,13 @@
      "users": [
       "vyagh"
      ]
+    },
+    {
+     "path": "receiver/huaweicloudcesreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/icmpcheckreceiver/",
@@ -5792,6 +7911,13 @@
      ]
     },
     {
+     "path": "receiver/icmpcheckreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/iisreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5800,6 +7926,13 @@
       "ishleenk17",
       "pjanotti"
      ]
+    },
+    {
+     "path": "receiver/iisreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/influxdbreceiver/",
@@ -5811,6 +7944,13 @@
      ]
     },
     {
+     "path": "receiver/influxdbreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/jaegerreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5818,6 +7958,13 @@
      "users": [
       "yurishkuro"
      ]
+    },
+    {
+     "path": "receiver/jaegerreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/journaldreceiver/",
@@ -5828,6 +7975,13 @@
       "belimawr",
       "namco1992"
      ]
+    },
+    {
+     "path": "receiver/journaldreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/k8sclusterreceiver/",
@@ -5842,6 +7996,13 @@
      ]
     },
     {
+     "path": "receiver/k8sclusterreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/k8seventsreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5851,6 +8012,13 @@
       "ChrsMark",
       "jinja2"
      ]
+    },
+    {
+     "path": "receiver/k8seventsreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/k8sobjectsreceiver/",
@@ -5865,6 +8033,13 @@
      ]
     },
     {
+     "path": "receiver/k8sobjectsreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/kafkametricsreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5872,6 +8047,13 @@
      "users": [
       "dloucasfx"
      ]
+    },
+    {
+     "path": "receiver/kafkametricsreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/kafkareceiver/",
@@ -5883,6 +8065,13 @@
       "MovieStoreGuy",
       "paulojmdias"
      ]
+    },
+    {
+     "path": "receiver/kafkareceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/kubeletstatsreceiver/",
@@ -5898,6 +8087,13 @@
      ]
     },
     {
+     "path": "receiver/kubeletstatsreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/libhoneyreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5907,6 +8103,13 @@
      ]
     },
     {
+     "path": "receiver/libhoneyreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/lokireceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5914,6 +8117,13 @@
      "users": [
       "mar4uk"
      ]
+    },
+    {
+     "path": "receiver/lokireceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/macosunifiedloggingreceiver/",
@@ -5926,6 +8136,13 @@
      ]
     },
     {
+     "path": "receiver/macosunifiedloggingreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/memcachedreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5933,6 +8150,13 @@
      "users": [
       "jsirianni"
      ]
+    },
+    {
+     "path": "receiver/memcachedreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/mongodbatlasreceiver/",
@@ -5944,6 +8168,13 @@
       "dyl10s",
       "ishleenk17"
      ]
+    },
+    {
+     "path": "receiver/mongodbatlasreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/mongodbreceiver/",
@@ -5963,6 +8194,13 @@
      ]
     },
     {
+     "path": "receiver/mongodbreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/mysqlreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5978,6 +8216,13 @@
      ]
     },
     {
+     "path": "receiver/mysqlreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/natsreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -5987,6 +8232,13 @@
       "kalebpace",
       "ChrsMark"
      ]
+    },
+    {
+     "path": "receiver/natsreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/netflowreceiver/",
@@ -5999,6 +8251,13 @@
      ]
     },
     {
+     "path": "receiver/netflowreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/nginxreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6007,6 +8266,13 @@
       "ishleenk17",
       "dyl10s"
      ]
+    },
+    {
+     "path": "receiver/nginxreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/nsxtreceiver/",
@@ -6019,6 +8285,13 @@
      ]
     },
     {
+     "path": "receiver/nsxtreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/ntpreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6027,6 +8300,13 @@
       "atoulme",
       "paulojmdias"
      ]
+    },
+    {
+     "path": "receiver/ntpreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/oracledbreceiver/",
@@ -6044,6 +8324,13 @@
      ]
     },
     {
+     "path": "receiver/oracledbreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/osqueryreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6051,6 +8338,13 @@
      "users": [
       "smithclay"
      ]
+    },
+    {
+     "path": "receiver/osqueryreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/otelarrowreceiver/",
@@ -6063,6 +8357,13 @@
      ]
     },
     {
+     "path": "receiver/otelarrowreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/otlpjsonfilereceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6072,6 +8373,13 @@
      ]
     },
     {
+     "path": "receiver/otlpjsonfilereceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/podmanreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6079,6 +8387,13 @@
      "users": [
       "rogercoll"
      ]
+    },
+    {
+     "path": "receiver/podmanreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/postgresqlreceiver/",
@@ -6097,6 +8412,13 @@
      ]
     },
     {
+     "path": "receiver/postgresqlreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/pprofreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6105,6 +8427,13 @@
       "MovieStoreGuy",
       "atoulme"
      ]
+    },
+    {
+     "path": "receiver/pprofreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/prometheusreceiver/",
@@ -6119,6 +8448,13 @@
      ]
     },
     {
+     "path": "receiver/prometheusreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/prometheusremotewritereceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6131,6 +8467,13 @@
      ]
     },
     {
+     "path": "receiver/prometheusremotewritereceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/pulsarreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6138,6 +8481,13 @@
      "users": [
       "dao-jun"
      ]
+    },
+    {
+     "path": "receiver/pulsarreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/purefareceiver/",
@@ -6149,6 +8499,13 @@
      ]
     },
     {
+     "path": "receiver/purefareceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/purefbreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6158,6 +8515,13 @@
      ]
     },
     {
+     "path": "receiver/purefbreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/rabbitmqreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6165,6 +8529,13 @@
      "users": [
       "VenuEmmadi"
      ]
+    },
+    {
+     "path": "receiver/rabbitmqreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/receivercreator/",
@@ -6178,6 +8549,13 @@
      ]
     },
     {
+     "path": "receiver/receivercreator/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/redfishreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6186,6 +8564,13 @@
       "steven-freed",
       "khushijain21"
      ]
+    },
+    {
+     "path": "receiver/redfishreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/redisreceiver/",
@@ -6197,6 +8582,13 @@
      ]
     },
     {
+     "path": "receiver/redisreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/saphanareceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6204,6 +8596,13 @@
      "users": [
       "dehaansa"
      ]
+    },
+    {
+     "path": "receiver/saphanareceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/simpleprometheusreceiver/",
@@ -6215,6 +8614,13 @@
      ]
     },
     {
+     "path": "receiver/simpleprometheusreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/skywalkingreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6222,6 +8628,13 @@
      "users": [
       "JaredTan95"
      ]
+    },
+    {
+     "path": "receiver/skywalkingreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/snmpreceiver/",
@@ -6234,6 +8647,13 @@
      ]
     },
     {
+     "path": "receiver/snmpreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/snowflakereceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6241,6 +8661,13 @@
      "users": [
       "shalper2"
      ]
+    },
+    {
+     "path": "receiver/snowflakereceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/splunkenterprisereceiver/",
@@ -6254,6 +8681,13 @@
      ]
     },
     {
+     "path": "receiver/splunkenterprisereceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/splunkhecreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6263,6 +8697,13 @@
      ]
     },
     {
+     "path": "receiver/splunkhecreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/sqlqueryreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6270,6 +8711,13 @@
      "users": [
       "crobert-1"
      ]
+    },
+    {
+     "path": "receiver/sqlqueryreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/sqlserverreceiver/",
@@ -6287,6 +8735,13 @@
      ]
     },
     {
+     "path": "receiver/sqlserverreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/sshcheckreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6296,6 +8751,13 @@
      ]
     },
     {
+     "path": "receiver/sshcheckreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/statsdreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6303,6 +8765,13 @@
      "users": [
       "jmacd"
      ]
+    },
+    {
+     "path": "receiver/statsdreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/stefreceiver/",
@@ -6318,6 +8787,13 @@
      ]
     },
     {
+     "path": "receiver/stefreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/syslogreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6327,6 +8803,13 @@
      ]
     },
     {
+     "path": "receiver/syslogreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/systemdreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6334,6 +8817,13 @@
      "users": [
       "atoulme"
      ]
+    },
+    {
+     "path": "receiver/systemdreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/tcpcheckreceiver/",
@@ -6347,6 +8837,13 @@
      ]
     },
     {
+     "path": "receiver/tcpcheckreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/tcplogreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6354,6 +8851,13 @@
      "users": [
       "VihasMakwana"
      ]
+    },
+    {
+     "path": "receiver/tcplogreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/tlscheckreceiver/",
@@ -6366,6 +8870,13 @@
      ]
     },
     {
+     "path": "receiver/tlscheckreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/udplogreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6373,6 +8884,13 @@
      "users": [
       "VihasMakwana"
      ]
+    },
+    {
+     "path": "receiver/udplogreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/vcenterreceiver/",
@@ -6383,6 +8901,13 @@
       "schmikei",
       "ishleenk17"
      ]
+    },
+    {
+     "path": "receiver/vcenterreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/vcrreceiver/",
@@ -6396,6 +8921,13 @@
      ]
     },
     {
+     "path": "receiver/vcrreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/webhookeventreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6404,6 +8936,13 @@
       "atoulme",
       "shalper2"
      ]
+    },
+    {
+     "path": "receiver/webhookeventreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/windowseventlogreceiver/",
@@ -6416,6 +8955,13 @@
      ]
     },
     {
+     "path": "receiver/windowseventlogreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/windowsperfcountersreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6424,6 +8970,13 @@
       "dashpole",
       "pjanotti"
      ]
+    },
+    {
+     "path": "receiver/windowsperfcountersreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/windowsservicereceiver/",
@@ -6436,6 +8989,13 @@
      ]
     },
     {
+     "path": "receiver/windowsservicereceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/yanggrpcreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6443,6 +9003,13 @@
      "users": [
       "atoulme"
      ]
+    },
+    {
+     "path": "receiver/yanggrpcreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "receiver/zipkinreceiver/",
@@ -6456,6 +9023,13 @@
      ]
     },
     {
+     "path": "receiver/zipkinreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "receiver/zookeeperreceiver/",
      "teams": [
       "collector-contrib-approvers"
@@ -6464,6 +9038,13 @@
       "antonblock",
       "akats7"
      ]
+    },
+    {
+     "path": "receiver/zookeeperreceiver/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "scraper/zookeeperscraper/",
@@ -6476,10 +9057,24 @@
      ]
     },
     {
+     "path": "scraper/zookeeperscraper/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "testbed/",
      "teams": [
       "collector-contrib-approvers",
       "collector-approvers"
+     ],
+     "users": []
+    },
+    {
+     "path": "testbed/go.*",
+     "teams": [
+      "collector-contrib-approvers"
      ],
      "users": []
     },
@@ -6496,6 +9091,13 @@
      ]
     },
     {
+     "path": "testbed/integrationtests/elasticsearch/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
      "path": "testbed/mockdatasenders/mockdatadogagentexporter/",
      "teams": [
       "collector-contrib-approvers"
@@ -6503,6 +9105,13 @@
      "users": [
       "boostchicken"
      ]
+    },
+    {
+     "path": "testbed/mockdatasenders/mockdatadogagentexporter/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
     },
     {
      "path": "reports/distributions/core.yaml",
@@ -10967,13 +13576,13 @@
     {
      "class": "processor",
      "emeritus": [
-      "michalpristas"
+      "michalpristas",
+      "rogercoll"
      ],
      "hasMetadata": true,
      "label": "processor/geoip",
      "owners": [
-      "andrzej-stencel",
-      "rogercoll"
+      "andrzej-stencel"
      ],
      "path": "processor/geoipprocessor",
      "seekingNew": false,
@@ -12686,14 +15295,14 @@
     {
      "class": "receiver",
      "emeritus": [
-      "djaglowski"
+      "djaglowski",
+      "rogercoll"
      ],
      "hasMetadata": true,
      "label": "receiver/elasticsearch",
      "owners": [
       "jsirianni",
-      "VihasMakwana",
-      "rogercoll"
+      "VihasMakwana"
      ],
      "path": "receiver/elasticsearchreceiver",
      "seekingNew": true,
@@ -14060,7 +16669,7 @@
       "rogercoll"
      ],
      "path": "receiver/podmanreceiver",
-     "seekingNew": false,
+     "seekingNew": true,
      "stability": {
       "alpha": [
        "metrics"
@@ -15030,62 +17639,6 @@
      "type": "testbed"
     },
     {
-     "class": null,
-     "emeritus": [],
-     "hasMetadata": false,
-     "label": "reports/distributions/core.yaml",
-     "owners": [],
-     "path": "reports/distributions/core.yaml",
-     "seekingNew": false,
-     "stability": {},
-     "teams": [
-      "collector-contrib-approvers"
-     ],
-     "type": "reports"
-    },
-    {
-     "class": null,
-     "emeritus": [],
-     "hasMetadata": false,
-     "label": "reports/distributions/contrib.yaml",
-     "owners": [],
-     "path": "reports/distributions/contrib.yaml",
-     "seekingNew": false,
-     "stability": {},
-     "teams": [
-      "collector-contrib-approvers"
-     ],
-     "type": "reports"
-    },
-    {
-     "class": null,
-     "emeritus": [],
-     "hasMetadata": false,
-     "label": "reports/distributions/k8s.yaml",
-     "owners": [],
-     "path": "reports/distributions/k8s.yaml",
-     "seekingNew": false,
-     "stability": {},
-     "teams": [
-      "collector-contrib-approvers"
-     ],
-     "type": "reports"
-    },
-    {
-     "class": null,
-     "emeritus": [],
-     "hasMetadata": false,
-     "label": "reports/distributions/otlp.yaml",
-     "owners": [],
-     "path": "reports/distributions/otlp.yaml",
-     "seekingNew": false,
-     "stability": {},
-     "teams": [
-      "collector-contrib-approvers"
-     ],
-     "type": "reports"
-    },
-    {
      "class": "exporter",
      "emeritus": [
       "khyatigandhi6",
@@ -15367,6 +17920,14 @@
      },
      {
       "company": null,
+      "name": "Roger Coll",
+      "user": "rogercoll",
+      "was": [
+       "triager"
+      ]
+     },
+     {
+      "company": null,
       "name": "Ruslan Kovalov",
       "user": "kovrus",
       "was": [
@@ -15530,11 +18091,6 @@
       "company": "Dynatrace",
       "name": "Ondrej Dubaj",
       "user": "odubajDT"
-     },
-     {
-      "company": "Elastic",
-      "name": "Roger Coll",
-      "user": "rogercoll"
      },
      {
       "company": "MagicPod",
@@ -21043,6 +23599,11 @@
       "company": "Splunk",
       "name": "Antoine Toulme",
       "user": "atoulme"
+     },
+     {
+      "company": "Red Hat",
+      "name": "Ishwar Kanse",
+      "user": "IshwarKanse"
      },
      {
       "company": "Coralogix",

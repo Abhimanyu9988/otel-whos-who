@@ -345,7 +345,7 @@
   },
   "ChrisLightfootWild": {
    "company": null,
-   "name": null
+   "name": "Chris Lightfoot-Wild"
   },
   "ChrsMark": {
    "company": "Elastic",
@@ -2148,13 +2148,6 @@
      "users": []
     },
     {
-     "path": "filter/",
-     "teams": [
-      "collector-approvers"
-     ],
-     "users": []
-    },
-    {
      "path": "otelcol/",
      "teams": [
       "collector-approvers"
@@ -2462,6 +2455,11 @@
       "company": "Datadog",
       "name": "Jade Guiton",
       "user": "jade-guiton-dd"
+     },
+     {
+      "company": "Splunk",
+      "name": "Jan Korona",
+      "user": "jkoronaAtCisco"
      },
      {
       "company": "Microsoft",
@@ -4851,6 +4849,22 @@
     },
     {
      "path": "internal/canonicaljson/go.*",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": []
+    },
+    {
+     "path": "internal/clusterscraper/",
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "users": [
+      "splunk-shanu"
+     ]
+    },
+    {
+     "path": "internal/clusterscraper/go.*",
      "teams": [
       "collector-contrib-approvers"
      ],
@@ -12042,6 +12056,22 @@
        "internal"
       ]
      },
+     "teams": [
+      "collector-contrib-approvers"
+     ],
+     "type": "internal"
+    },
+    {
+     "class": null,
+     "emeritus": [],
+     "hasMetadata": true,
+     "label": "internal/clusterscraper",
+     "owners": [
+      "splunk-shanu"
+     ],
+     "path": "internal/clusterscraper",
+     "seekingNew": false,
+     "stability": {},
      "teams": [
       "collector-contrib-approvers"
      ],

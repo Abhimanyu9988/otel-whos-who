@@ -14797,7 +14797,7 @@
      "path": "receiver/apachesparkreceiver",
      "seekingNew": false,
      "stability": {
-      "alpha": [
+      "beta": [
        "metrics"
       ]
      },
